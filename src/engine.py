@@ -19,11 +19,11 @@ OUTPUT_COLUMNS = [
 ]
 
 CANDIDATE_PRODUCT_FAMILIES = [
-    'macbook', 'thinkpad', 'ideapad', 'yoga', 'legion',
+    'macbook', 'thinkpad', 'ideapad', 'yoga', 'legion', 'loq',
     'xps', 'inspiron', 'latitude', 'precision', 'alienware', 'vostro',
-    'elitebook', 'probook', 'pavilion', 'spectre', 'envy', 'zbook', 'omen',
-    'zenbook', 'vivobook', 'rog', 'aspire', 'swift', 'nitro', 'predator',
-    'chromebook', 'surface', 'gram', 'thinkbook',
+    'elitebook', 'probook', 'pavilion', 'spectre', 'envy', 'zbook', 'omen', 'victus',
+    'zenbook', 'vivobook', 'expertbook', 'rog', 'tuf', 'aspire', 'swift', 'nitro', 'predator',
+    'chromebook', 'surface', 'gram', 'thinkbook', 'cyborg', 'katana', 'aorus',
 ]
 
 SUBMODEL_QUALIFIERS = {
@@ -173,19 +173,19 @@ class LaptopRecommenderEngine:
         cat_low = df['category'].astype(str).str.lower()
         self.is_gaming_category = cat_low.eq('gaming').to_numpy()
         self.is_gaming_capable = (
-            cat_low.eq('gaming') | gpu_low.str.contains(r'gtx|rtx|rx\s*5[678]0|radeon\s+r9|960m|965m|970m|980m', regex=True)
+            cat_low.eq('gaming') | gpu_low.str.contains(r'gtx|rtx|rx\s*[567]\d{2,3}m?|radeon\s+r9|960m|965m|970m|980m', regex=True)
         ).to_numpy()
         self.has_dedicated_gpu = (
-            self.is_gaming_capable | gpu_low.str.contains(r'quadro|geforce\s+mx|940mx|950m|radeon\s+r7|radeon\s+530', regex=True)
+            self.is_gaming_capable | gpu_low.str.contains(r'quadro|geforce\s+mx|mx\s*[12345]\d0|940mx|950m|radeon\s+r7|radeon\s+530|arc\s+a\d{3}m?', regex=True)
         ).to_numpy()
 
         has_ssd_or_flash = (self.ssd_gb > 0) | (self.flash_gb > 0)
         cpu_str = df['cpu'].astype(str).str.lower()
-        cpu_tier = np.where(cpu_str.str.contains('i7|i9|ryzen 7|ryzen 9'), 1.0,
-                   np.where(cpu_str.str.contains('i5|ryzen 5'), 0.75,
-                   np.where(cpu_str.str.contains('i3|ryzen 3'), 0.50, 0.25)))
+        cpu_tier = np.where(cpu_str.str.contains(r'i7|i9|ryzen\s*[79]|core\s+ultra\s*[79]|core\s+[79]\b|m[234]\s+(?:pro|max)', regex=True), 1.0,
+                   np.where(cpu_str.str.contains(r'i5|ryzen\s*5|core\s+ultra\s*5|core\s+5\b|apple\s+m[1234]', regex=True), 0.75,
+                   np.where(cpu_str.str.contains(r'i3|ryzen\s*3|core\s+3\b', regex=True), 0.50, 0.25)))
         disp_str = df['display'].astype(str).str.lower()
-        fhd_score = np.where(disp_str.str.contains('1920x1080|2560x|3840x|4k|retina|fhd|ips'), 1.0, 0.50)
+        fhd_score = np.where(disp_str.str.contains(r'1920x1080|1920x1200|2560x|2880x|3840x|4k|retina|fhd|wuxga|qhd|oled|ips', regex=True), 1.0, 0.50)
         ram_score = np.clip(ram_num / 16.0, 0.25, 1.0)
         ssd_score = np.where(has_ssd_or_flash, 1.0, 0.40)
         self.quality_scores = (0.35 * cpu_tier + 0.30 * ram_score + 0.20 * ssd_score + 0.15 * fhd_score)

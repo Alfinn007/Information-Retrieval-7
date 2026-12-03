@@ -2,6 +2,7 @@ import re
 from dataclasses import dataclass, field
 from typing import Any, Dict, List, Optional, Tuple
 
+from src.config import PROTECTED_TECH_TOKENS
 from src.intents import (
     CHEAP_ALIASES,
     CODING_ALIASES,
@@ -10,6 +11,7 @@ from src.intents import (
     LIGHTWEIGHT_ALIASES,
     NEGATION_WORDS,
 )
+from src.preprocessor import _stem_id_word
 
 VALID_RAM_GB = {2, 4, 6, 8, 12, 16, 24, 32, 64}
 SCREEN_TOLERANCE = 0.6
@@ -818,30 +820,35 @@ def parse_constraints(query: str) -> Tuple[Constraints, str]:
     clean_remaining = _cut(clean_no_cpu, spec_spans)
 
     # 7. Preferensi paling murah vs preferensi murah/hemat
+    stemmed_remaining = " ".join(
+        _stem_id_word(tok) if (len(tok) >= 5 and tok.isalpha() and tok not in PROTECTED_TECH_TOKENS) else tok
+        for tok in clean_remaining.split()
+    )
+
     if _EXPLICIT_CHEAPEST.search(clean_remaining):
         c.sort_cheapest_explicit = True
         clean_remaining = _EXPLICIT_CHEAPEST.sub(' ', clean_remaining)
         clean_remaining = re.sub(r'\s+', ' ', clean_remaining).strip()
-    elif _CHEAP_INTENT.search(clean_remaining) or re.search(r'\bbudget\b', clean_remaining):
+    elif _CHEAP_INTENT.search(clean_remaining) or _CHEAP_INTENT.search(stemmed_remaining) or re.search(r'\bbudget\b', clean_remaining):
         c.prefer_cheap = True
 
-    if _LIGHTWEIGHT_INTENT.search(clean_remaining) and c.weight_max_kg is None:
+    if (_LIGHTWEIGHT_INTENT.search(clean_remaining) or _LIGHTWEIGHT_INTENT.search(stemmed_remaining)) and c.weight_max_kg is None:
         c.prefer_lightweight = True
 
-    # 8. Intent kebutuhan & asumsi sistem
-    if _GAMING_INTENT.search(clean_remaining) and not c.exclude_gaming:
+    # 8. Intent kebutuhan & asumsi sistem (mendukung kata berimbuhan via stemming)
+    if (_GAMING_INTENT.search(clean_remaining) or _GAMING_INTENT.search(stemmed_remaining)) and not c.exclude_gaming:
         c.require_gaming_gpu = True
         if c.ram_min is None and (c.ram_max is None or c.ram_max >= 8):
             c.ram_min = 8
             c.ram_source = "system_assumption"
             c.ram_reason = "gaming"
-    elif _CREATOR_INTENT.search(clean_remaining):
+    elif _CREATOR_INTENT.search(clean_remaining) or _CREATOR_INTENT.search(stemmed_remaining) or re.search(r'\b(?:desain|edit|gambar)\b', stemmed_remaining):
         c.require_creator_spec = True
         if c.ram_min is None and (c.ram_max is None or c.ram_max >= 8):
             c.ram_min = 8
             c.ram_source = "system_assumption"
             c.ram_reason = "edit video/desain"
-    elif _CODING_INTENT.search(clean_remaining):
+    elif _CODING_INTENT.search(clean_remaining) or _CODING_INTENT.search(stemmed_remaining) or re.search(r'\b(?:program|olah)\b', stemmed_remaining):
         if c.ram_min is None and (c.ram_max is None or c.ram_max >= 8):
             c.ram_min = 8
             c.ram_source = "system_assumption"

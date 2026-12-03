@@ -1,8 +1,22 @@
+import os
 import re
-import pandas as pd
 from pathlib import Path
-from src.config import EURO_TO_IDR_RATE
+from typing import Optional, Tuple
+
+import pandas as pd
+from src.config import (
+    AGGREGATED_CSV_PATH,
+    CATALOG_CSV_PATH,
+    EURO_TO_IDR_RATE,
+    LEGACY_CSV_PATH,
+    SCRAPED_CSV_PATH,
+)
 from src.preprocessor import TextPreprocessor
+
+STANDARD_COLUMNS = [
+    'id', 'brand', 'name', 'category', 'display', 'cpu', 'ram',
+    'storage', 'gpu', 'os', 'weight', 'price_idr'
+]
 
 SPEC_DEDUP_COLUMNS = [
     'brand', 'name', 'display', 'cpu', 'ram',
@@ -12,6 +26,20 @@ SPEC_DEDUP_COLUMNS = [
 
 def _norm_cell(val) -> str:
     return re.sub(r'\s+', ' ', str(val or '').strip().lower())
+
+
+def _read_standard_csv(filepath: Path) -> pd.DataFrame:
+    """Baca CSV skema standar tanpa mengubah sel kosong menjadi 'nan'."""
+    df = pd.read_csv(filepath, dtype=str, keep_default_na=False)
+    for col in STANDARD_COLUMNS:
+        if col not in df.columns:
+            df[col] = "0" if col == "price_idr" else ""
+    for col in df.columns:
+        if col == "price_idr":
+            continue
+        df[col] = df[col].astype(str).str.strip()
+    df["price_idr"] = pd.to_numeric(df["price_idr"], errors="coerce").fillna(0).astype(int)
+    return df
 
 
 class LaptopRepository:
@@ -52,10 +80,21 @@ class LaptopRepository:
 
     def append_scraped_csv(self, filepath: Path):
         if Path(filepath).exists():
-            new_df = pd.read_csv(filepath)
+            new_df = _read_standard_csv(Path(filepath))
             self.df = pd.concat([self.df, new_df], ignore_index=True)
             self._deduplicate_exact()
         return self
+
+    def load_aggregated_csv(self, filepath: Path):
+        """Muat katalog CSV hasil agregasi tanpa mengubah nilai kosong menjadi NaN."""
+        agg_df = _read_standard_csv(Path(filepath))
+        self.df = pd.concat([self.df, agg_df], ignore_index=True)
+        self._deduplicate_exact()
+        return self
+
+    def load_catalog(self, filepath: Path = CATALOG_CSV_PATH):
+        """Muat satu dataset katalog terpadu LAPTOPEX (7.373 dokumen unik)."""
+        return self.load_aggregated_csv(filepath)
 
     def build_corpus(self, preprocessor: TextPreprocessor) -> pd.DataFrame:
         price_tier = self.df['price_idr'].apply(
@@ -70,3 +109,22 @@ class LaptopRepository:
         )
         self.df['clean_document'] = raw_docs.apply(preprocessor.clean_text)
         return self.df
+
+
+def load_repository_by_mode(mode: Optional[str] = None) -> Tuple[LaptopRepository, str, str]:
+    """Muat katalog tunggal terpadu LAPTOPEX (default: 'unified', 7.373 dokumen unik)."""
+    raw_mode = (mode if mode is not None else os.environ.get("DATA_MODE", "unified")).strip().lower()
+    if raw_mode == "legacy":
+        repo = LaptopRepository().load_legacy_csv(LEGACY_CSV_PATH)
+        repo.append_scraped_csv(SCRAPED_CSV_PATH)
+        note = f"Harga IDR adalah estimasi dari harga EUR dataset dengan kurs tetap 1 EUR = Rp{EURO_TO_IDR_RATE:,.0f}".replace(',', '.')
+        return repo, "legacy", note
+
+    if not CATALOG_CSV_PATH.exists():
+        raise FileNotFoundError(
+            f"File katalog terpadu tidak ditemukan: {CATALOG_CSV_PATH}. "
+            "Jalankan dulu: python dataset_aggregator/run_aggregate.py"
+        )
+    repo = LaptopRepository().load_catalog(CATALOG_CSV_PATH)
+    note = "Harga IDR berasal dari katalog terpadu LAPTOPEX (toko resmi Indonesia & referensi global terkonversi)"
+    return repo, "unified", note

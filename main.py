@@ -1,7 +1,7 @@
 import pandas as pd
-from src.config import LEGACY_CSV_PATH, SCRAPED_CSV_PATH, DICT_JSON_PATH
+from src.config import DICT_JSON_PATH
 from src.preprocessor import TextPreprocessor
-from src.repository import LaptopRepository
+from src.repository import load_repository_by_mode
 from src.expander import QueryExpander
 from src.engine import LaptopRecommenderEngine
 
@@ -13,8 +13,7 @@ pd.set_option('display.width', 1000)
 def main():
     preprocessor = TextPreprocessor()
     expander = QueryExpander(DICT_JSON_PATH)
-    repo = LaptopRepository().load_legacy_csv(LEGACY_CSV_PATH)
-    repo.append_scraped_csv(SCRAPED_CSV_PATH)
+    repo, data_mode, price_note = load_repository_by_mode()
     engine = LaptopRecommenderEngine(repo, preprocessor, expander)
     engine.fit_index()
 
@@ -22,6 +21,8 @@ def main():
 
     print("=" * 65)
     print("   SISTEM REKOMENDASI LAPTOP - QUERY EXPANSION & TF-IDF")
+    print(f"   Mode Dataset : {data_mode} ({len(repo.df)} dokumen)")
+    print(f"   Info Harga   : {price_note}")
     print("   Ketik 'exit' untuk keluar dari program")
     print("=" * 65)
 

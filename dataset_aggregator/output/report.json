@@ -1,0 +1,46 @@
+{
+  "sources_requested": [
+    "kliknklik",
+    "anugrahpratama",
+    "itgaleri",
+    "agres",
+    "legacy",
+    "public",
+    "external"
+  ],
+  "source_raw_counts": {
+    "kliknklik": 669,
+    "anugrahpratama": 12,
+    "itgaleri": 127,
+    "agres": 301,
+    "legacy": 1303,
+    "public": 8476,
+    "external": 0
+  },
+  "blocked_domains": [],
+  "total_raw": 10888,
+  "total_valid_before_dedup": 9336,
+  "total_rejected": 1552,
+  "rejected_reasons": {
+    "aksesoris_non_laptop": 724,
+    "gagal_normalisasi_identitas": 464,
+    "identitas_tidak_lengkap": 147,
+    "spesifikasi_cpu_ram_kosong": 31,
+    "harga_di_luar_rentang": 186
+  },
+  "raw_count": 9336,
+  "unique_count": 7373,
+  "overlap_removed": 1963,
+  "by_primary_source": {
+    "kliknklik.com": 436,
+    "agres.id": 214,
+    "anugrahpratama.com": 11,
+    "itgaleri.com": 121,
+    "legacy:laptop_price.csv": 1117,
+    "public:alexey_laptops.csv": 1921,
+    "public:amazon_milad.csv": 2251,
+    "public:amazon_juju.csv": 880,
+    "public:flipkart_manjit.csv": 422
+  },
+  "output_csv": "D:\\Project\\ir\\Information-Retrieval-7\\dataset_aggregator\\output\\laptops_aggregated.csv"
+}

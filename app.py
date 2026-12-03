@@ -4,9 +4,9 @@ from pathlib import Path
 from flask import Flask, request, jsonify, send_from_directory
 from flask_cors import CORS
 
-from src.config import LEGACY_CSV_PATH, SCRAPED_CSV_PATH, DICT_JSON_PATH, EURO_TO_IDR_RATE
+from src.config import DICT_JSON_PATH
 from src.preprocessor import TextPreprocessor
-from src.repository import LaptopRepository
+from src.repository import load_repository_by_mode
 from src.expander import QueryExpander
 from src.engine import LaptopRecommenderEngine
 
@@ -15,10 +15,27 @@ WEB_DIR = BASE_DIR / "web"
 
 DEFAULT_TOP_N = 30
 MAX_TOP_N = 100
-PRICE_NOTE = f"Harga IDR adalah estimasi dari harga EUR dataset dengan kurs tetap 1 EUR = Rp{EURO_TO_IDR_RATE:,.0f}".replace(',', '.')
 
 app = Flask(__name__, static_folder=str(WEB_DIR), static_url_path='')
 CORS(app)
+
+
+def _build_meta_by_id(df) -> dict:
+    """Bangun peta id -> {'url', 'source'} tanpa mengubah output engine."""
+    meta = {}
+    has_url = 'url' in df.columns
+    has_source = 'source' in df.columns
+    if not has_url and not has_source:
+        return meta
+    for _, row in df.iterrows():
+        rid = str(row.get('id', ''))
+        raw_url = row.get('url', '') if has_url else ''
+        raw_src = row.get('source', '') if has_source else ''
+        meta[rid] = {
+            'url': raw_url.strip() if isinstance(raw_url, str) else '',
+            'source': raw_src.strip() if isinstance(raw_src, str) else '',
+        }
+    return meta
 
 
 def get_local_ip():
@@ -37,11 +54,11 @@ def get_local_ip():
 print("[*] Menginisialisasi Sistem Rekomendasi Laptop IR-7...")
 preprocessor = TextPreprocessor()
 expander = QueryExpander(DICT_JSON_PATH)
-repo = LaptopRepository().load_legacy_csv(LEGACY_CSV_PATH)
-repo.append_scraped_csv(SCRAPED_CSV_PATH)
+repo, DATA_MODE, PRICE_NOTE = load_repository_by_mode()
+META_BY_ID = _build_meta_by_id(repo.df)
 engine = LaptopRecommenderEngine(repo, preprocessor, expander)
 engine.fit_index()
-print("[+] Engine siap menerima request pencarian!")
+print(f"[+] Engine siap! Mode dataset: {DATA_MODE} ({len(repo.df)} dokumen).")
 
 
 @app.route('/')
@@ -62,6 +79,7 @@ def api_stats():
     return jsonify({
         "total_documents": int(len(engine.repo.df)),
         "price_note": PRICE_NOTE,
+        "data_mode": DATA_MODE,
     })
 
 
@@ -92,9 +110,11 @@ def api_search():
     results_list = []
     if not df_results.empty:
         for rank, (_, row) in enumerate(df_results.iterrows(), start=1):
+            row_id = str(row.get('id', ''))
+            row_meta = META_BY_ID.get(row_id, {})
             results_list.append({
                 "rank": rank,
-                "id": str(row.get('id', '')),
+                "id": row_id,
                 "brand": str(row.get('brand', '')),
                 "name": str(row.get('name', '')),
                 "category": str(row.get('category', '')),
@@ -109,6 +129,8 @@ def api_search():
                 "score": float(row.get('score', 0.0)),
                 "match_reasons": list(row.get('match_reasons', []) or []),
                 "variants": list(row.get('variants', []) or []),
+                "url": row_meta.get('url', ''),
+                "source": row_meta.get('source', ''),
             })
 
     response_data = {
