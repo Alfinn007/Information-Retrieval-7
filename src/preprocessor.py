@@ -20,7 +20,6 @@ def _stem_id_word(word: str) -> str:
     if _SASTRAWI_STEMMER is not None:
         return _SASTRAWI_STEMMER.stem(word)
 
-    # Fallback ringan berbasis aturan imbuhan jika PySastrawi tidak terpasang
     stemmed = word
     for suf in _FALLBACK_SUFFIXES:
         if stemmed.endswith(suf) and len(stemmed) - len(suf) >= 4:
@@ -56,9 +55,11 @@ class TextPreprocessor:
     def clean_text(self, text: str, use_stemming: Optional[bool] = None) -> str:
         apply_stem = self.use_stemming if use_stemming is None else use_stemming
         text = str(text).lower()
+        text = re.sub(r'(\d),(\d)', r'\1.\2', text)
         for pattern, replacement in self.rules.items():
             text = re.sub(pattern, replacement, text)
         text = re.sub(r'[^a-z0-9.\s]', ' ', text)
+        text = re.sub(r'(?<!\d)\.|\.(?!\d)', ' ', text)
 
         tokens = []
         for w in text.split():

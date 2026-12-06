@@ -245,7 +245,7 @@ class LaptopRecommenderEngine:
             if pos_brands:
                 c.allowed_brands = sorted(pos_brands)
                 c.required_brand = c.allowed_brands[0] if len(c.allowed_brands) == 1 else None
-            q_low = self._cut_text_spans(q_low, pos_spans)
+            # q_low = self._cut_text_spans(q_low, pos_spans)
 
         for fam in self.known_families:
             m_fam = re.search(rf'(?<![a-z0-9]){re.escape(fam)}(?![a-z0-9])', q_low)
@@ -279,7 +279,9 @@ class LaptopRecommenderEngine:
         if c.ram_min is not None:
             mask &= (self.ram_gb >= c.ram_min) if c.ram_min_inclusive else (self.ram_gb > c.ram_min)
         if c.ram_max is not None:
-            mask &= (self.ram_gb <= c.ram_max) if c.ram_max_inclusive else (self.ram_gb < c.ram_max)
+            mask &= (self.ram_gb > 0) & (
+                (self.ram_gb <= c.ram_max) if c.ram_max_inclusive else (self.ram_gb < c.ram_max)
+            )
         if c.storage_min_gb is not None:
             mask &= (self.storage_gb >= c.storage_min_gb) if c.storage_min_inclusive else (self.storage_gb > c.storage_min_gb)
         if c.storage_max_gb is not None:
