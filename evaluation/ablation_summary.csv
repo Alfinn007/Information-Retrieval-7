@@ -1,0 +1,4 @@
+data_mode,mode,coverage_str,precision_at_5_rel1,precision_at_5_rel2,ndcg_at_5,avg_candidates,median_candidates,violations,impossible_rejected
+unified,no_expansion,11/28 (39.3%),0.3929,0.2571,0.37,319.86,0.0,0,2/2 (100.0%)
+unified,stemming_only,11/28 (39.3%),0.3929,0.2571,0.37,319.86,0.0,0,2/2 (100.0%)
+unified,with_expansion,28/28 (100.0%),1.0,0.5,0.935,2405.93,1674.0,0,2/2 (100.0%)
