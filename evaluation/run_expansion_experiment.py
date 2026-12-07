@@ -1,9 +1,14 @@
 """
-Runner eksperimen query expansion (use_expansion=True vs False).
+Runner eksperimen ablasi Stemming & Query Expansion pada korpus tunggal LAPTOPEX (7.373 laptop).
+Membandingkan 3 mode pada 30 kueri uji (28 layak + 2 mustahil):
+- no_expansion   : Baseline TF-IDF tanpa stemming & tanpa query expansion
+- stemming_only  : TF-IDF + Protected Indonesian Stemming (Sastrawi) tanpa query expansion
+- with_expansion : LAPTOPEX penuh (TF-IDF + Protected Stemming + Expanded Query Expansion)
+
 Menghasilkan:
 - evaluation/expansion_results.csv
 - evaluation/expansion_summary.csv
-- evaluation/annotation_sheet.csv (lembar penilaian manusia tanpa label asal mode)
+- evaluation/annotation_sheet.csv (lembar penilaian blind tanpa kolom mode)
 """
 import hashlib
 import re
@@ -16,7 +21,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from src.config import DICT_JSON_PATH, LEGACY_CSV_PATH, SCRAPED_CSV_PATH
+from src.config import CATALOG_CSV_PATH, DICT_JSON_PATH
 from src.constraints import SCREEN_TOLERANCE
 from src.engine import LaptopRecommenderEngine, parse_storage_specs, parse_weight_kg
 from src.evaluator import SystemEvaluator
@@ -24,10 +29,7 @@ from src.expander import QueryExpander
 from src.preprocessor import TextPreprocessor
 from src.repository import LaptopRepository
 
-# 24 kueri Indonesia:
-# - 6 kueri contoh website
-# - kebutuhan sehari-hari, identitas produk, spesifikasi, campuran, kasus tanpa hasil,
-#   serta parafrase yang tidak dipakai saat menyetel aturan
+# 30 kueri uji Bahasa Indonesia (28 kueri layak + 2 kueri mustahil)
 EVAL_QUERIES = [
     # 6 kueri contoh website
     "laptop gaming murah",
@@ -36,39 +38,46 @@ EVAL_QUERIES = [
     "coding ssd 512gb",
     "laptop 2 in 1 touch screen",
     "laptop macbook",
-    # Kebutuhan sehari-hari & parafrase baru
+    # 8 kueri kebutuhan sehari-hari, negasi, & domain baru
     "buat kuliah, nggak buat gaming",
     "bukan laptop gaming",
     "laptop kerja kantoran tahan lama",
     "untuk mahasiswa desain grafis",
     "laptop buat anak sekolah daring hemat",
     "perangkat ringan buat dibawa bepergian",
-    # Identitas produk & campuran
+    "laptop untuk mahasiswa arsitektur 3d",
+    "laptop baterai awet untuk rapat zoom",
+    # 6 kueri berimbuhan Bahasa Indonesia (menguji Stemming + Stem-Aware QE)
+    "laptop untuk perkuliahan dan pemrograman",
+    "laptop buat mendesain dan mengedit video",
+    "rekomendasi perangkat pekerjaan akuntansi dan perpajakan",
+    "laptop ringan untuk pembelajaran mahasiswa",
+    "laptop tangguh buat pengolahan data dan kecerdasan buatan",
+    "laptop yang bisa dilipat untuk menggambar ilustrasi",
+    # 4 kueri identitas produk & spek modern katalog 7.373
     "ThinkPad RAM 16 GB",
     "Asus ROG gaming",
-    "Dell XPS layar 15 inch",
+    "ASUS TUF RTX 4060",
     "Lenovo ThinkPad tanpa HDD",
-    # Spesifikasi & harga beragam
+    # 4 kueri spesifikasi & harga beragam
     "ngoding budget 8 juta",
     "laptop maksimal 8000000",
-    "laptop 7,5 juta ssd 256gb",
     "kisaran 10 juta ram 8gb",
     "berat maksimal 1,5 kg ssd 256gb",
-    "yang paling murah di bawah 8 juta",
-    # Kasus tanpa hasil (syarat mustahil)
-    "gaming maksimal 5 juta",
-    "macbook maksimal 5 juta",
+    # 2 kasus tanpa hasil (syarat mustahil pada katalog 7.373 laptop)
+    "gaming RTX 4060 maksimal 5 juta",
+    "macbook M3 maksimal 5 juta",
 ]
 
 IMPOSSIBLE_QUERIES = {
-    "gaming maksimal 5 juta",
-    "macbook maksimal 5 juta",
+    "gaming RTX 4060 maksimal 5 juta",
+    "macbook M3 maksimal 5 juta",
 }
 FEASIBLE_QUERIES = [q for q in EVAL_QUERIES if q not in IMPOSSIBLE_QUERIES]
 
 
 def load_existing_labels(sheet_path: Path) -> Dict[Tuple[str, str], str]:
-    """Muat label penilai manusia yang sudah terisi agar tidak terhapus saat runner dijalankan ulang."""
+    """Muat label penilai yang sudah terisi agar tidak terhapus saat runner dijalankan ulang."""
     if not sheet_path.exists():
         return {}
     try:
@@ -225,19 +234,36 @@ def count_violations(row: pd.Series, constraints) -> int:
     return violations
 
 
+_DEFAULT_ENGINES = None
+
+
 def run_experiment(
     out_dir: Optional[Path] = None,
     engine: Optional[LaptopRecommenderEngine] = None,
 ) -> Dict[str, int]:
+    global _DEFAULT_ENGINES
     target_dir = Path(out_dir) if out_dir is not None else Path(__file__).resolve().parent
     target_dir.mkdir(parents=True, exist_ok=True)
 
     if engine is None:
-        preprocessor = TextPreprocessor()
-        expander = QueryExpander(DICT_JSON_PATH)
-        repo = LaptopRepository().load_legacy_csv(LEGACY_CSV_PATH).append_scraped_csv(SCRAPED_CSV_PATH)
-        engine = LaptopRecommenderEngine(repo, preprocessor, expander)
-        engine.fit_index()
+        if _DEFAULT_ENGINES is None:
+            repo_main = LaptopRepository().load_catalog(CATALOG_CSV_PATH)
+            pre_stem = TextPreprocessor(use_stemming=True)
+            expander = QueryExpander(DICT_JSON_PATH, preprocessor=pre_stem)
+            engine_stem = LaptopRecommenderEngine(repo_main, pre_stem, expander)
+            engine_stem.fit_index()
+
+            # Baseline tanpa stemming (memakai salinan DataFrame katalog yang sama)
+            repo_base = LaptopRepository()
+            repo_base.df = repo_main.df.drop(columns=["clean_document"], errors="ignore").copy()
+            pre_base = TextPreprocessor(use_stemming=False)
+            engine_base = LaptopRecommenderEngine(repo_base, pre_base, expander)
+            engine_base.fit_index()
+            _DEFAULT_ENGINES = (engine_stem, engine_base)
+        engine_stem, engine_base = _DEFAULT_ENGINES
+    else:
+        engine_stem = engine
+        engine_base = engine
 
     sheet_path = target_dir / "annotation_sheet.csv"
     existing_labels = load_existing_labels(sheet_path)
@@ -247,11 +273,17 @@ def run_experiment(
     summary_rows = []
     pool_map = {}
 
+    mode_specs = [
+        ("no_expansion", engine_base, False),
+        ("stemming_only", engine_stem, False),
+        ("with_expansion", engine_stem, True),
+    ]
+
     for query in EVAL_QUERIES:
         ids_by_mode = {}
         query_type = "impossible" if query in IMPOSSIBLE_QUERIES else "feasible"
-        for mode_name, use_exp in [("no_expansion", False), ("with_expansion", True)]:
-            out = engine.search(query, top_n=k, use_expansion=use_exp)
+        for mode_name, eng, use_exp in mode_specs:
+            out = eng.search(query, top_n=k, use_expansion=use_exp)
             df_res = out.results
             ids_by_mode[mode_name] = [str(x) for x in df_res["id"].tolist()] if not df_res.empty else []
 
@@ -270,6 +302,7 @@ def run_experiment(
                     "name": row["name"],
                     "category": row["category"],
                     "display": row["display"],
+                    "cpu": row["cpu"],
                     "ram": row["ram"],
                     "storage": row["storage"],
                     "gpu": row["gpu"],
@@ -308,7 +341,7 @@ def run_experiment(
             })
 
         overlap = SystemEvaluator.top_k_overlap(ids_by_mode["no_expansion"], ids_by_mode["with_expansion"], k=k)
-        for s_row in summary_rows[-2:]:
+        for s_row in summary_rows[-len(mode_specs):]:
             s_row["overlap_top5_count"] = overlap["overlap_count"]
             s_row["overlap_top5_jaccard"] = overlap["jaccard"]
 

@@ -1,0 +1,85 @@
+query,mode,Has_Result,Precision@5 (rel>=1),Precision@5 (rel==2),nDCG@5
+laptop gaming murah,no_expansion,1,1.0,0.0,1.0
+laptop gaming murah,stemming_only,1,1.0,0.0,1.0
+laptop gaming murah,with_expansion,1,1.0,0.0,1.0
+edit video 16gb 15 inch,no_expansion,0,0.0,0.0,0.0
+edit video 16gb 15 inch,stemming_only,0,0.0,0.0,0.0
+edit video 16gb 15 inch,with_expansion,1,1.0,1.0,1.0
+kuliah ringan di bawah 8 juta,no_expansion,0,0.0,0.0,0.0
+kuliah ringan di bawah 8 juta,stemming_only,0,0.0,0.0,0.0
+kuliah ringan di bawah 8 juta,with_expansion,1,1.0,1.0,1.0
+coding ssd 512gb,no_expansion,0,0.0,0.0,0.0
+coding ssd 512gb,stemming_only,0,0.0,0.0,0.0
+coding ssd 512gb,with_expansion,1,1.0,1.0,1.0
+laptop 2 in 1 touch screen,no_expansion,1,1.0,1.0,1.0
+laptop 2 in 1 touch screen,stemming_only,1,1.0,1.0,1.0
+laptop 2 in 1 touch screen,with_expansion,1,1.0,1.0,1.0
+laptop macbook,no_expansion,1,1.0,1.0,1.0
+laptop macbook,stemming_only,1,1.0,1.0,1.0
+laptop macbook,with_expansion,1,1.0,1.0,1.0
+"buat kuliah, nggak buat gaming",no_expansion,0,0.0,0.0,0.0
+"buat kuliah, nggak buat gaming",stemming_only,0,0.0,0.0,0.0
+"buat kuliah, nggak buat gaming",with_expansion,1,1.0,1.0,1.0
+bukan laptop gaming,no_expansion,1,1.0,1.0,1.0
+bukan laptop gaming,stemming_only,1,1.0,1.0,1.0
+bukan laptop gaming,with_expansion,1,1.0,1.0,1.0
+laptop kerja kantoran tahan lama,no_expansion,0,0.0,0.0,0.0
+laptop kerja kantoran tahan lama,stemming_only,0,0.0,0.0,0.0
+laptop kerja kantoran tahan lama,with_expansion,1,1.0,1.0,1.0
+untuk mahasiswa desain grafis,no_expansion,0,0.0,0.0,0.0
+untuk mahasiswa desain grafis,stemming_only,0,0.0,0.0,0.0
+untuk mahasiswa desain grafis,with_expansion,1,1.0,1.0,1.0
+laptop buat anak sekolah daring hemat,no_expansion,0,0.0,0.0,0.0
+laptop buat anak sekolah daring hemat,stemming_only,0,0.0,0.0,0.0
+laptop buat anak sekolah daring hemat,with_expansion,1,1.0,0.6,0.9808
+perangkat ringan buat dibawa bepergian,no_expansion,0,0.0,0.0,0.0
+perangkat ringan buat dibawa bepergian,stemming_only,0,0.0,0.0,0.0
+perangkat ringan buat dibawa bepergian,with_expansion,1,1.0,0.6,0.8421
+laptop untuk mahasiswa arsitektur 3d,no_expansion,0,0.0,0.0,0.0
+laptop untuk mahasiswa arsitektur 3d,stemming_only,0,0.0,0.0,0.0
+laptop untuk mahasiswa arsitektur 3d,with_expansion,1,1.0,0.4,0.7604
+laptop baterai awet untuk rapat zoom,no_expansion,0,0.0,0.0,0.0
+laptop baterai awet untuk rapat zoom,stemming_only,0,0.0,0.0,0.0
+laptop baterai awet untuk rapat zoom,with_expansion,1,1.0,1.0,1.0
+laptop untuk perkuliahan dan pemrograman,no_expansion,0,0.0,0.0,0.0
+laptop untuk perkuliahan dan pemrograman,stemming_only,0,0.0,0.0,0.0
+laptop untuk perkuliahan dan pemrograman,with_expansion,1,1.0,0.0,1.0
+laptop buat mendesain dan mengedit video,no_expansion,0,0.0,0.0,0.0
+laptop buat mendesain dan mengedit video,stemming_only,0,0.0,0.0,0.0
+laptop buat mendesain dan mengedit video,with_expansion,1,1.0,1.0,1.0
+rekomendasi perangkat pekerjaan akuntansi dan perpajakan,no_expansion,0,0.0,0.0,0.0
+rekomendasi perangkat pekerjaan akuntansi dan perpajakan,stemming_only,0,0.0,0.0,0.0
+rekomendasi perangkat pekerjaan akuntansi dan perpajakan,with_expansion,1,1.0,1.0,1.0
+laptop ringan untuk pembelajaran mahasiswa,no_expansion,0,0.0,0.0,0.0
+laptop ringan untuk pembelajaran mahasiswa,stemming_only,0,0.0,0.0,0.0
+laptop ringan untuk pembelajaran mahasiswa,with_expansion,1,1.0,0.6,0.8299
+laptop tangguh buat pengolahan data dan kecerdasan buatan,no_expansion,0,0.0,0.0,0.0
+laptop tangguh buat pengolahan data dan kecerdasan buatan,stemming_only,0,0.0,0.0,0.0
+laptop tangguh buat pengolahan data dan kecerdasan buatan,with_expansion,1,1.0,1.0,1.0
+laptop yang bisa dilipat untuk menggambar ilustrasi,no_expansion,0,0.0,0.0,0.0
+laptop yang bisa dilipat untuk menggambar ilustrasi,stemming_only,0,0.0,0.0,0.0
+laptop yang bisa dilipat untuk menggambar ilustrasi,with_expansion,1,1.0,0.6,0.9686
+ThinkPad RAM 16 GB,no_expansion,1,1.0,0.8,0.8869
+ThinkPad RAM 16 GB,stemming_only,1,1.0,0.8,0.8869
+ThinkPad RAM 16 GB,with_expansion,1,1.0,0.8,0.9125
+Asus ROG gaming,no_expansion,1,1.0,0.4,0.7694
+Asus ROG gaming,stemming_only,1,1.0,0.4,0.7694
+Asus ROG gaming,with_expansion,1,1.0,0.8,1.0
+ASUS TUF RTX 4060,no_expansion,1,1.0,1.0,1.0
+ASUS TUF RTX 4060,stemming_only,1,1.0,1.0,1.0
+ASUS TUF RTX 4060,with_expansion,1,1.0,1.0,1.0
+Lenovo ThinkPad tanpa HDD,no_expansion,1,1.0,0.8,0.9026
+Lenovo ThinkPad tanpa HDD,stemming_only,1,1.0,0.8,0.9026
+Lenovo ThinkPad tanpa HDD,with_expansion,1,1.0,1.0,1.0
+ngoding budget 8 juta,no_expansion,0,0.0,0.0,0.0
+ngoding budget 8 juta,stemming_only,0,0.0,0.0,0.0
+ngoding budget 8 juta,with_expansion,1,1.0,1.0,1.0
+laptop maksimal 8000000,no_expansion,1,1.0,1.0,1.0
+laptop maksimal 8000000,stemming_only,1,1.0,1.0,1.0
+laptop maksimal 8000000,with_expansion,1,1.0,1.0,1.0
+kisaran 10 juta ram 8gb,no_expansion,1,1.0,1.0,1.0
+kisaran 10 juta ram 8gb,stemming_only,1,1.0,1.0,1.0
+kisaran 10 juta ram 8gb,with_expansion,1,1.0,1.0,1.0
+"berat maksimal 1,5 kg ssd 256gb",no_expansion,1,1.0,1.0,1.0
+"berat maksimal 1,5 kg ssd 256gb",stemming_only,1,1.0,1.0,1.0
+"berat maksimal 1,5 kg ssd 256gb",with_expansion,1,1.0,1.0,1.0

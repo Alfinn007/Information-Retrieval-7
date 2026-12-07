@@ -1,0 +1,4 @@
+mode,Evaluated_Queries,Query_Coverage,Precision@5 (rel>=1),Precision@5 (rel==2),nDCG@5,Feasible_Covered,Mean_Candidates,Median_Candidates,Total_Violations,Impossible_Rejected
+no_expansion,28,0.3929,0.3929,0.3214,0.3771,11,328.07,0.0,0,2/2
+stemming_only,28,0.3929,0.3929,0.3214,0.3771,11,328.07,0.0,0,2/2
+with_expansion,28,1.0,1.0,0.8357,0.9748,28,2414.14,1676.0,0,2/2

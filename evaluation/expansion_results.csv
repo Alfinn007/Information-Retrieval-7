@@ -1,164 +1,251 @@
-query,mode,rank,product_id,brand,name,category,display,ram,storage,gpu,weight,price_idr,score
-laptop gaming murah,no_expansion,1,550,Acer,Aspire 7,Gaming,15.6 inch Full HD 1920x1080,8GB,1TB HDD,Nvidia GeForce GTX 1050,2.4kg,13566000,0.3936
-laptop gaming murah,no_expansion,2,708,Dell,Inspiron 5577,Gaming,15.6 inch Full HD 1920x1080,8GB,1TB HDD,Nvidia GeForce GTX 1050,2.56kg,13923000,0.3852
-laptop gaming murah,no_expansion,3,1208,Lenovo,Legion Y520-15IKBN,Gaming,15.6 inch IPS Panel Full HD 1920x1080,8GB,1TB HDD,Nvidia GeForce GTX 1050,2.4kg,13923000,0.3835
-laptop gaming murah,no_expansion,4,1187,MSI,PL60 7RD,Gaming,15.6 inch IPS Panel Full HD 1920x1080,8GB,1TB HDD,Nvidia GeForce GTX 1050,2.2kg,14263000,0.3758
-laptop gaming murah,no_expansion,5,154,Dell,Inspiron 7567,Gaming,15.6 inch Full HD 1920x1080,8GB,1.0TB Hybrid,Nvidia GeForce GTX 1050,2.62kg,15283000,0.3734
-laptop gaming murah,with_expansion,1,550,Acer,Aspire 7,Gaming,15.6 inch Full HD 1920x1080,8GB,1TB HDD,Nvidia GeForce GTX 1050,2.4kg,13566000,0.4399
-laptop gaming murah,with_expansion,2,191,Lenovo,Legion Y520-15IKBN,Gaming,15.6 inch IPS Panel Full HD 1920x1080,8GB,256GB SSD,Nvidia GeForce GTX 1050,2.4kg,13243000,0.4295
-laptop gaming murah,with_expansion,3,708,Dell,Inspiron 5577,Gaming,15.6 inch Full HD 1920x1080,8GB,1TB HDD,Nvidia GeForce GTX 1050,2.56kg,13923000,0.4276
-laptop gaming murah,with_expansion,4,92,Asus,FX550IK-DM018T (FX-9830P/8GB/1TB/Radeon,Gaming,15.6 inch Full HD 1920x1080,8GB,1TB HDD,AMD Radeon RX 560,2.45kg,11883000,0.422
-laptop gaming murah,with_expansion,5,798,Dell,Inspiron 7567,Gaming,15.6 inch Full HD 1920x1080,8GB,256GB SSD,Nvidia GeForce GTX 1050,2.62kg,16745000,0.4099
-edit video 16gb 15 inch,with_expansion,1,752,Lenovo,Thinkpad P51s,Workstation,15.6 inch IPS Panel 4K Ultra HD 3840x2160,16GB,1TB SSD,Nvidia Quadro M520M,2.5kg,56083000,0.4324
-edit video 16gb 15 inch,with_expansion,2,440,Lenovo,Thinkpad T570,Workstation,15.6 inch IPS Panel 4K Ultra HD 3840x2160,16GB,512GB SSD,Nvidia GeForce 940MX,2.3kg,41565000,0.3637
-edit video 16gb 15 inch,with_expansion,3,744,HP,ZBook 15,Workstation,15.6 inch Full HD 1920x1080,16GB,256GB SSD,Nvidia Quadro M2200,2.6kg,41123000,0.353
-edit video 16gb 15 inch,with_expansion,4,458,Dell,Precision 3520,Workstation,15.6 inch IPS Panel Full HD 1920x1080,16GB,256GB SSD,Nvidia Quadro M620,2.17kg,33575000,0.3434
-edit video 16gb 15 inch,with_expansion,5,208,Dell,Precision 7520,Workstation,15.6 inch 4K Ultra HD 3840x2160,16GB,256GB SSD +  1TB HDD,Nvidia Quadro M1200,2.8kg,51935000,0.309
-kuliah ringan di bawah 8 juta,with_expansion,1,540,Mediacom,SmartBook Edge,Notebook,13.3 inch IPS Panel Full HD 1920x1080,4GB,32GB SSD,Intel HD Graphics 500,1.2kg,6273000,0.3178
-kuliah ringan di bawah 8 juta,with_expansion,2,195,Vero,K147 (N3350/4GB/32GB/FHD/W10),Notebook,14.0 inch IPS Panel Full HD 1920x1080,4GB,32GB Flash Storage,Intel HD Graphics 500,1.3kg,4420000,0.3108
-kuliah ringan di bawah 8 juta,with_expansion,3,1063,Asus,Chromebook C202SA,Netbook,11.6 inch 1366x768,4GB,16GB Flash Storage,Intel HD Graphics 400,1.2kg,4894300,0.3
-kuliah ringan di bawah 8 juta,with_expansion,4,582,Mediacom,SmartBook 141,Notebook,14.0 inch Full HD 1920x1080,4GB,32GB SSD,Intel HD Graphics,1.4kg,4233000,0.2962
-kuliah ringan di bawah 8 juta,with_expansion,5,522,Asus,VivoBook E12,Netbook,11.6 inch 1366x768,2GB,32GB Flash Storage,Intel HD Graphics 500,1.1kg,4165000,0.2937
-coding ssd 512gb,with_expansion,1,1098,HP,Spectre x360,Ultrabook,13.3 inch IPS Panel 4K Ultra HD 3840x2160,16GB,512GB SSD,Intel HD Graphics 620,1.3kg,34833000,0.3077
-coding ssd 512gb,with_expansion,2,316,Dell,XPS 13,Ultrabook,13.3 inch IPS Panel 4K Ultra HD / Touchscreen 3840x2160,16GB,1TB SSD,Intel UHD Graphics 620,1.21kg,42483000,0.2996
-coding ssd 512gb,with_expansion,3,825,Razer,Blade Stealth,Ultrabook,12.5 inch IPS Panel 4K Ultra HD / Touchscreen 3840x2160,16GB,512GB SSD,Intel HD Graphics 620,1.29kg,30583000,0.2728
-coding ssd 512gb,with_expansion,4,647,Dell,XPS 15,Notebook,15.6 inch 4K Ultra HD / Touchscreen 3840x2160,16GB,1TB SSD,Nvidia GeForce GTX 1050,2.06kg,40783000,0.2627
-coding ssd 512gb,with_expansion,5,149,HP,EliteBook Folio,Ultrabook,12.5 inch IPS Panel 4K Ultra HD / Touchscreen 3840x2160,8GB,512GB SSD,Intel HD Graphics 515,0.97kg,34238000,0.2243
-laptop 2 in 1 touch screen,no_expansion,1,1204,Dell,Inspiron 5578,2 in 1 Convertible,15.6 inch Full HD / Touchscreen 1920x1080,16GB,512GB SSD,Intel HD Graphics 620,2.09kg,20043000,0.9289
-laptop 2 in 1 touch screen,no_expansion,2,224,Dell,Inspiron 5379,2 in 1 Convertible,13.3 inch Full HD / Touchscreen 1920x1080,16GB,512GB SSD,Intel UHD Graphics 620,1.62kg,21743000,0.925
-laptop 2 in 1 touch screen,no_expansion,3,1220,Dell,Inspiron 5579,2 in 1 Convertible,15.6 inch Full HD / Touchscreen 1920x1080,16GB,512GB SSD,Intel UHD Graphics 620,2kg,21845000,0.9237
-laptop 2 in 1 touch screen,no_expansion,4,1289,Lenovo,Yoga 900-13ISK,2 in 1 Convertible,13.3 inch IPS Panel Quad HD+ / Touchscreen 3200x1800,16GB,512GB SSD,Intel HD Graphics 520,1.3kg,25483000,0.9092
-laptop 2 in 1 touch screen,no_expansion,5,914,Dell,XPS 13,2 in 1 Convertible,13.3 inch Full HD / Touchscreen 1920x1080,16GB,256GB SSD,Intel HD Graphics 615,1.22kg,28033000,0.9
-laptop 2 in 1 touch screen,with_expansion,1,1204,Dell,Inspiron 5578,2 in 1 Convertible,15.6 inch Full HD / Touchscreen 1920x1080,16GB,512GB SSD,Intel HD Graphics 620,2.09kg,20043000,0.9289
-laptop 2 in 1 touch screen,with_expansion,2,224,Dell,Inspiron 5379,2 in 1 Convertible,13.3 inch Full HD / Touchscreen 1920x1080,16GB,512GB SSD,Intel UHD Graphics 620,1.62kg,21743000,0.925
-laptop 2 in 1 touch screen,with_expansion,3,1220,Dell,Inspiron 5579,2 in 1 Convertible,15.6 inch Full HD / Touchscreen 1920x1080,16GB,512GB SSD,Intel UHD Graphics 620,2kg,21845000,0.9237
-laptop 2 in 1 touch screen,with_expansion,4,1289,Lenovo,Yoga 900-13ISK,2 in 1 Convertible,13.3 inch IPS Panel Quad HD+ / Touchscreen 3200x1800,16GB,512GB SSD,Intel HD Graphics 520,1.3kg,25483000,0.9092
-laptop 2 in 1 touch screen,with_expansion,5,914,Dell,XPS 13,2 in 1 Convertible,13.3 inch Full HD / Touchscreen 1920x1080,16GB,256GB SSD,Intel HD Graphics 615,1.22kg,28033000,0.9
-laptop macbook,no_expansion,1,8,Apple,Macbook Air,Ultrabook,13.3 inch 1440x900,8GB,256GB Flash Storage,Intel HD Graphics 6000,1.34kg,19697900,0.2884
-laptop macbook,no_expansion,2,46,Apple,MacBook Pro,Ultrabook,13.3 inch IPS Panel Retina Display 2560x1600,8GB,256GB SSD,Intel Iris Graphics 540,1.37kg,24123000,0.2606
-laptop macbook,no_expansion,3,1084,Apple,"MacBook 12""",Ultrabook,12.0 inch IPS Panel Retina Display 2304x1440,8GB,256GB Flash Storage,Intel HD Graphics 515,0.920kg,22100000,0.2471
-laptop macbook,with_expansion,1,8,Apple,Macbook Air,Ultrabook,13.3 inch 1440x900,8GB,256GB Flash Storage,Intel HD Graphics 6000,1.34kg,19697900,0.4057
-laptop macbook,with_expansion,2,46,Apple,MacBook Pro,Ultrabook,13.3 inch IPS Panel Retina Display 2560x1600,8GB,256GB SSD,Intel Iris Graphics 540,1.37kg,24123000,0.3666
-laptop macbook,with_expansion,3,83,Apple,"MacBook 12""",Ultrabook,12.0 inch IPS Panel Retina Display 2304x1440,8GB,512GB SSD,Intel HD Graphics 615,0.92kg,25670000,0.3434
-"buat kuliah, nggak buat gaming",with_expansion,1,755,HP,250 G6,Notebook,15.6 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 520,1.86kg,9163000,0.3181
-"buat kuliah, nggak buat gaming",with_expansion,2,466,HP,17-BS092ND (i3-6006U/8GB/256GB/W10),Notebook,17.3 inch 1600x900,8GB,256GB SSD,Intel HD Graphics 520,2.5kg,10878300,0.3041
-"buat kuliah, nggak buat gaming",with_expansion,3,245,Lenovo,IdeaPad 320-15ISK,Notebook,15.6 inch 1366x768,8GB,128GB SSD,Intel HD Graphics 520,2.2kg,10013000,0.3036
-"buat kuliah, nggak buat gaming",with_expansion,4,749,Dell,Vostro 3568,Notebook,15.6 inch 1366x768,8GB,256GB SSD,Intel HD Graphics 520,2kg,11305000,0.3006
-"buat kuliah, nggak buat gaming",with_expansion,5,691,HP,17-bs000nv I3,Notebook,17.3 inch IPS Panel Full HD 1920x1080,4GB,256GB SSD,AMD Radeon R5 520,2.5kg,11883000,0.2944
-bukan laptop gaming,no_expansion,1,240,Dell,Inspiron 5567,Notebook,15.6 inch Full HD 1920x1080,16GB,256GB SSD,AMD Radeon R7 M445,2.36kg,15283000,0.9225
-bukan laptop gaming,no_expansion,2,184,Dell,Inspiron 5570,Notebook,15.6 inch Full HD 1920x1080,16GB,256GB SSD +  2TB HDD,AMD Radeon 530,2.02kg,17833000,0.9095
-bukan laptop gaming,no_expansion,3,1189,HP,ProBook 450,Notebook,15.6 inch Full HD 1920x1080,16GB,512GB SSD,Intel UHD Graphics 620,2.1kg,19703000,0.8991
-bukan laptop gaming,no_expansion,4,1204,Dell,Inspiron 5578,2 in 1 Convertible,15.6 inch Full HD / Touchscreen 1920x1080,16GB,512GB SSD,Intel HD Graphics 620,2.09kg,20043000,0.8983
-bukan laptop gaming,no_expansion,5,94,HP,Probook 430,Notebook,13.3 inch Full HD 1920x1080,16GB,512GB SSD,Intel UHD Graphics 620,1.49kg,20349000,0.8963
-bukan laptop gaming,with_expansion,1,240,Dell,Inspiron 5567,Notebook,15.6 inch Full HD 1920x1080,16GB,256GB SSD,AMD Radeon R7 M445,2.36kg,15283000,0.9225
-bukan laptop gaming,with_expansion,2,184,Dell,Inspiron 5570,Notebook,15.6 inch Full HD 1920x1080,16GB,256GB SSD +  2TB HDD,AMD Radeon 530,2.02kg,17833000,0.9095
-bukan laptop gaming,with_expansion,3,1189,HP,ProBook 450,Notebook,15.6 inch Full HD 1920x1080,16GB,512GB SSD,Intel UHD Graphics 620,2.1kg,19703000,0.8991
-bukan laptop gaming,with_expansion,4,1204,Dell,Inspiron 5578,2 in 1 Convertible,15.6 inch Full HD / Touchscreen 1920x1080,16GB,512GB SSD,Intel HD Graphics 620,2.09kg,20043000,0.8983
-bukan laptop gaming,with_expansion,5,94,HP,Probook 430,Notebook,13.3 inch Full HD 1920x1080,16GB,512GB SSD,Intel UHD Graphics 620,1.49kg,20349000,0.8963
-laptop kerja kantoran tahan lama,with_expansion,1,637,Asus,ZenBook 3,Ultrabook,14.0 inch Full HD 1920x1080,16GB,512GB SSD,Intel HD Graphics 620,1.1kg,32300000,0.3253
-laptop kerja kantoran tahan lama,with_expansion,2,390,Asus,Zenbook Flip,Ultrabook,13.3 inch Full HD / Touchscreen 1920x1080,16GB,512GB SSD,Intel HD Graphics 620,1.1kg,29731300,0.3107
-laptop kerja kantoran tahan lama,with_expansion,3,67,Asus,ZenBook Pro,Ultrabook,15.6 inch Full HD 1920x1080,16GB,512GB SSD,Nvidia GeForce GTX 1050 Ti,1.8kg,33711000,0.3027
-laptop kerja kantoran tahan lama,with_expansion,4,304,Asus,ZenBook UX530UQ-PRO,Ultrabook,15.6 inch Full HD 1920x1080,16GB,512GB SSD,Nvidia GeForce 940MX,1.63kg,24956000,0.2806
-laptop kerja kantoran tahan lama,with_expansion,5,9,Asus,ZenBook UX430UN,Ultrabook,14.0 inch Full HD 1920x1080,16GB,512GB SSD,Nvidia GeForce MX150,1.3kg,25415000,0.2784
-untuk mahasiswa desain grafis,with_expansion,1,359,HP,Zbook 15,Workstation,15.6 inch Full HD 1920x1080,8GB,256GB SSD,Nvidia Quadro M1200,2.6kg,29550590,0.3208
-untuk mahasiswa desain grafis,with_expansion,2,394,Dell,Precision 5520,Workstation,15.6 inch IPS Panel Full HD 1920x1080,8GB,256GB SSD,Nvidia Quadro M1200,2kg,36295000,0.3079
-untuk mahasiswa desain grafis,with_expansion,3,1151,HP,ZBook 17,Workstation,17.3 inch IPS Panel Full HD 1920x1080,8GB,256GB SSD,Nvidia Quadro M3000M,3kg,67139800,0.3066
-untuk mahasiswa desain grafis,with_expansion,4,417,Lenovo,ThinkPad P51,Workstation,15.6 inch Full HD 1920x1080,8GB,512GB SSD,Nvidia Quadro M1200,2.67kg,32725000,0.3016
-untuk mahasiswa desain grafis,with_expansion,5,964,HP,ZBook Studio,Workstation,15.6 inch IPS Panel Full HD 1920x1080,8GB,8GB SSD,Nvidia Quadro M1000M,2.0kg,38233000,0.3007
-laptop buat anak sekolah daring hemat,with_expansion,1,895,Dell,Inspiron 3552,Notebook,15.6 inch 1366x768,4GB,500GB HDD,Intel HD Graphics,2.2kg,6273000,0.5711
-laptop buat anak sekolah daring hemat,with_expansion,2,944,Lenovo,IdeaPad 320-15IAP,Notebook,15.6 inch 1366x768,4GB,1TB HDD,Intel HD Graphics 505,2.2kg,5253000,0.5553
-laptop buat anak sekolah daring hemat,with_expansion,3,170,Acer,Aspire 3,Notebook,15.6 inch 1366x768,4GB,1TB HDD,Intel HD Graphics 505,2.1kg,6179670,0.5522
-laptop buat anak sekolah daring hemat,with_expansion,4,544,HP,250 G6,Notebook,15.6 inch Full HD 1920x1080,4GB,256GB SSD,Intel HD Graphics 405,1.86kg,6782830,0.5404
-laptop buat anak sekolah daring hemat,with_expansion,5,26,Dell,Inspiron 3567,Notebook,15.6 inch 1366x768,4GB,1TB HDD,Intel HD Graphics 520,2.3kg,7116880,0.5364
-perangkat ringan buat dibawa bepergian,with_expansion,1,684,Asus,Zenbook 3,Ultrabook,14.0 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,1.1kg,19295000,0.4443
-perangkat ringan buat dibawa bepergian,with_expansion,2,390,Asus,Zenbook Flip,Ultrabook,13.3 inch Full HD / Touchscreen 1920x1080,16GB,512GB SSD,Intel HD Graphics 620,1.1kg,29731300,0.4277
-perangkat ringan buat dibawa bepergian,with_expansion,3,660,Dell,XPS 13,Ultrabook,13.3 inch Full HD 1920x1080,8GB,256GB SSD,Intel UHD Graphics 620,1.2kg,24648300,0.4161
-perangkat ringan buat dibawa bepergian,with_expansion,4,840,Lenovo,Thinkpad X1,Ultrabook,14.0 inch IPS Panel Quad HD+ 2560x1440,16GB,512GB SSD,Intel HD Graphics 520,1.1kg,35683000,0.4008
-perangkat ringan buat dibawa bepergian,with_expansion,5,315,Lenovo,IdeaPad 720S-13IKB,Notebook,13.3 inch IPS Panel Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,1.1kg,16983000,0.3804
-ThinkPad RAM 16 GB,no_expansion,1,1257,Lenovo,ThinkPad 13,Notebook,13.3 inch IPS Panel Full HD 1920x1080,16GB,512GB SSD,Intel HD Graphics 620,1.4kg,25483000,0.2783
-ThinkPad RAM 16 GB,no_expansion,2,793,Lenovo,ThinkPad T470s,Ultrabook,14.0 inch Full HD 1920x1080,16GB,512GB SSD,Intel HD Graphics 620,1.7kg,39083000,0.2647
-ThinkPad RAM 16 GB,no_expansion,3,406,Lenovo,Thinkpad X1,Ultrabook,14.0 inch IPS Panel 2560x1440,16GB,1TB SSD,Intel HD Graphics 620,1.13kg,44625000,0.2484
-ThinkPad RAM 16 GB,no_expansion,4,495,Lenovo,Thinkpad X270,Ultrabook,12.5 inch IPS Panel Full HD 1920x1080,16GB,512GB SSD,Intel HD Graphics 620,1.36kg,30566000,0.2471
-ThinkPad RAM 16 GB,no_expansion,5,194,Lenovo,Thinkpad Yoga,2 in 1 Convertible,14.0 inch Touchscreen 2560x1440,16GB,1TB SSD,Intel HD Graphics 620,1.42kg,48008000,0.2351
-ThinkPad RAM 16 GB,with_expansion,1,793,Lenovo,ThinkPad T470s,Ultrabook,14.0 inch Full HD 1920x1080,16GB,512GB SSD,Intel HD Graphics 620,1.7kg,39083000,0.3337
-ThinkPad RAM 16 GB,with_expansion,2,1257,Lenovo,ThinkPad 13,Notebook,13.3 inch IPS Panel Full HD 1920x1080,16GB,512GB SSD,Intel HD Graphics 620,1.4kg,25483000,0.3235
-ThinkPad RAM 16 GB,with_expansion,3,406,Lenovo,Thinkpad X1,Ultrabook,14.0 inch IPS Panel 2560x1440,16GB,1TB SSD,Intel HD Graphics 620,1.13kg,44625000,0.3132
-ThinkPad RAM 16 GB,with_expansion,4,495,Lenovo,Thinkpad X270,Ultrabook,12.5 inch IPS Panel Full HD 1920x1080,16GB,512GB SSD,Intel HD Graphics 620,1.36kg,30566000,0.3116
-ThinkPad RAM 16 GB,with_expansion,5,194,Lenovo,Thinkpad Yoga,2 in 1 Convertible,14.0 inch Touchscreen 2560x1440,16GB,1TB SSD,Intel HD Graphics 620,1.42kg,48008000,0.2633
-Asus ROG gaming,no_expansion,1,1227,Asus,Rog Strix,Gaming,15.6 inch Full HD 1920x1080,16GB,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,2.2kg,41633000,0.4455
-Asus ROG gaming,no_expansion,2,862,Asus,Rog GL502VM-DS74,Gaming,15.6 inch Full HD 1920x1080,16GB,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,2.1kg,32283000,0.3778
-Asus ROG gaming,no_expansion,3,396,Asus,Rog GL753VD-GC042T,Gaming,17.3 inch Full HD 1920x1080,8GB,1TB HDD,Nvidia GeForce GTX 1050,3kg,17663000,0.3759
-Asus ROG gaming,no_expansion,4,1012,Asus,Rog GL553VE-DS74,Gaming,15.6 inch Full HD 1920x1080,16GB,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,2.5kg,30583000,0.3757
-Asus ROG gaming,no_expansion,5,1265,Asus,Rog GL502VS,Gaming,15.6 inch IPS Panel Full HD 1920x1080,16GB,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1070,2.34kg,39525000,0.3659
-Asus ROG gaming,with_expansion,1,388,Asus,ROG Strix,Gaming,15.6 inch IPS Panel Full HD 1920x1080,8GB,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,2.3kg,28135000,0.5167
-Asus ROG gaming,with_expansion,2,862,Asus,Rog GL502VM-DS74,Gaming,15.6 inch Full HD 1920x1080,16GB,128GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,2.1kg,32283000,0.4449
-Asus ROG gaming,with_expansion,3,1107,Asus,Rog GL702VM-GC354T,Gaming,17.3 inch IPS Panel Full HD 1920x1080,8GB,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1060,2.7kg,27183000,0.4352
-Asus ROG gaming,with_expansion,4,1012,Asus,Rog GL553VE-DS74,Gaming,15.6 inch Full HD 1920x1080,16GB,256GB SSD +  1TB HDD,Nvidia GeForce GTX 1050 Ti,2.5kg,30583000,0.4321
-Asus ROG gaming,with_expansion,5,396,Asus,Rog GL753VD-GC042T,Gaming,17.3 inch Full HD 1920x1080,8GB,1TB HDD,Nvidia GeForce GTX 1050,3kg,17663000,0.4286
-Dell XPS layar 15 inch,no_expansion,1,298,Dell,XPS 15,Notebook,15.6 inch Full HD 1920x1080,8GB,256GB SSD,Nvidia GeForce GTX 1050,2kg,31093000,0.4141
-Dell XPS layar 15 inch,with_expansion,1,494,Dell,XPS 15,Notebook,15.6 inch Full HD 1920x1080,16GB,512GB SSD,Nvidia GeForce GTX 1050,2.06kg,32283000,0.4162
-Lenovo ThinkPad tanpa HDD,no_expansion,1,512,Lenovo,ThinkPad 13,Notebook,13.3 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,1.44kg,16133000,0.3584
-Lenovo ThinkPad tanpa HDD,no_expansion,2,580,Lenovo,Thinkpad E570,Notebook,15.6 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,2.3kg,14110000,0.3543
-Lenovo ThinkPad tanpa HDD,no_expansion,3,1184,Lenovo,ThinkPad T570,Notebook,15.6 inch IPS Panel Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,1.95kg,23630000,0.3376
-Lenovo ThinkPad tanpa HDD,no_expansion,4,506,Lenovo,ThinkPad L570,Notebook,15.6 inch IPS Panel Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,2.3kg,15487000,0.335
-Lenovo ThinkPad tanpa HDD,no_expansion,5,460,Lenovo,ThinkPad T470,Notebook,14.0 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,1.65kg,22865000,0.3303
-Lenovo ThinkPad tanpa HDD,with_expansion,1,512,Lenovo,ThinkPad 13,Notebook,13.3 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,1.44kg,16133000,0.3801
-Lenovo ThinkPad tanpa HDD,with_expansion,2,580,Lenovo,Thinkpad E570,Notebook,15.6 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,2.3kg,14110000,0.3757
-Lenovo ThinkPad tanpa HDD,with_expansion,3,833,Lenovo,ThinkPad X1,Ultrabook,14.0 inch IPS Panel Full HD 1920x1080,8GB,256GB Flash Storage,Intel HD Graphics 620,1.13kg,31875000,0.3706
-Lenovo ThinkPad tanpa HDD,with_expansion,4,824,Lenovo,Thinkpad T470s,Ultrabook,14.0 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,1.32kg,31603000,0.3663
-Lenovo ThinkPad tanpa HDD,with_expansion,5,1184,Lenovo,ThinkPad T570,Notebook,15.6 inch IPS Panel Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,1.95kg,23630000,0.358
-ngoding budget 8 juta,with_expansion,1,318,Acer,ES1-523-84K7 (A8-7410/8GB/256GB/FHD/W10),Notebook,15.6 inch Full HD 1920x1080,8GB,256GB SSD,AMD Radeon R5,2.23kg,7973000,0.0489
-ngoding budget 8 juta,with_expansion,2,179,Dell,Inspiron 3567,Notebook,15.6 inch 1366x768,8GB,1TB HDD,Intel HD Graphics 620,2.3kg,7803000,0.0306
-ngoding budget 8 juta,with_expansion,3,261,HP,15-BW094nd (A6-9220/8GB/128GB/W10),Notebook,15.6 inch 1366x768,8GB,128GB SSD,AMD Radeon R4 Graphics,1.91kg,7580300,0.0292
-ngoding budget 8 juta,with_expansion,4,1181,Lenovo,IdeaPad 310-15ISK,Notebook,15.6 inch 1366x768,8GB,1TB HDD,Intel HD Graphics 520,2.2kg,7803000,0.0283
-ngoding budget 8 juta,with_expansion,5,534,Lenovo,IdeaPad 320-15ISK,Notebook,15.6 inch 1366x768,8GB,2TB HDD,Nvidia GeForce 920MX,2.2kg,7803000,0.0258
-laptop maksimal 8000000,no_expansion,1,634,Lenovo,IdeaPad 320-15IKBN,Notebook,15.6 inch Full HD 1920x1080,4GB,128GB SSD,Intel HD Graphics 620,2.2kg,7956000,0.5913
-laptop maksimal 8000000,no_expansion,2,1135,Vero,V131 (X5-Z8350/4GB/32GB/FHD/W10),Notebook,13.3 inch Full HD 1920x1080,4GB,32GB Flash Storage,Intel HD Graphics 400,1.35kg,3332000,0.5841
-laptop maksimal 8000000,no_expansion,3,800,Vero,K146 (N3350/4GB/32GB/W10),Notebook,14.0 inch 1920x1080,4GB,32GB Flash Storage,Intel HD Graphics 500,1.22kg,3449300,0.5818
-laptop maksimal 8000000,no_expansion,4,633,Mediacom,SmartBook 140,Notebook,14.0 inch Full HD 1920x1080,2GB,32GB Flash Storage,Intel HD Graphics,1.4kg,4063000,0.5763
-laptop maksimal 8000000,no_expansion,5,31,Chuwi,"LapBook 15.6""",Notebook,15.6 inch Full HD 1920x1080,4GB,64GB Flash Storage,Intel HD Graphics,1.89kg,4164830,0.5756
-laptop maksimal 8000000,with_expansion,1,634,Lenovo,IdeaPad 320-15IKBN,Notebook,15.6 inch Full HD 1920x1080,4GB,128GB SSD,Intel HD Graphics 620,2.2kg,7956000,0.5913
-laptop maksimal 8000000,with_expansion,2,1135,Vero,V131 (X5-Z8350/4GB/32GB/FHD/W10),Notebook,13.3 inch Full HD 1920x1080,4GB,32GB Flash Storage,Intel HD Graphics 400,1.35kg,3332000,0.5841
-laptop maksimal 8000000,with_expansion,3,800,Vero,K146 (N3350/4GB/32GB/W10),Notebook,14.0 inch 1920x1080,4GB,32GB Flash Storage,Intel HD Graphics 500,1.22kg,3449300,0.5818
-laptop maksimal 8000000,with_expansion,4,633,Mediacom,SmartBook 140,Notebook,14.0 inch Full HD 1920x1080,2GB,32GB Flash Storage,Intel HD Graphics,1.4kg,4063000,0.5763
-laptop maksimal 8000000,with_expansion,5,31,Chuwi,"LapBook 15.6""",Notebook,15.6 inch Full HD 1920x1080,4GB,64GB Flash Storage,Intel HD Graphics,1.89kg,4164830,0.5756
-"laptop 7,5 juta ssd 256gb",no_expansion,1,60,Asus,X541UA-DM1897 (i3-6006U/4GB/256GB/FHD/Linux),Notebook,15.6 inch Full HD 1920x1080,4GB,256GB SSD,Intel HD Graphics 520,2kg,7055000,0.61
-"laptop 7,5 juta ssd 256gb",no_expansion,2,266,Lenovo,IdeaPad 320-15ISK,Notebook,15.6 inch Full HD 1920x1080,4GB,256GB SSD,Intel HD Graphics 520,2.2kg,7548000,0.5975
-"laptop 7,5 juta ssd 256gb",no_expansion,3,53,HP,255 G6,Notebook,15.6 inch Full HD 1920x1080,4GB,256GB SSD,AMD Radeon R4 Graphics,1.86kg,6774330,0.5731
-"laptop 7,5 juta ssd 256gb",no_expansion,4,318,Acer,ES1-523-84K7 (A8-7410/8GB/256GB/FHD/W10),Notebook,15.6 inch Full HD 1920x1080,8GB,256GB SSD,AMD Radeon R5,2.23kg,7973000,0.5619
-"laptop 7,5 juta ssd 256gb",no_expansion,5,544,HP,250 G6,Notebook,15.6 inch Full HD 1920x1080,4GB,256GB SSD,Intel HD Graphics 405,1.86kg,6782830,0.5606
-"laptop 7,5 juta ssd 256gb",with_expansion,1,60,Asus,X541UA-DM1897 (i3-6006U/4GB/256GB/FHD/Linux),Notebook,15.6 inch Full HD 1920x1080,4GB,256GB SSD,Intel HD Graphics 520,2kg,7055000,0.61
-"laptop 7,5 juta ssd 256gb",with_expansion,2,266,Lenovo,IdeaPad 320-15ISK,Notebook,15.6 inch Full HD 1920x1080,4GB,256GB SSD,Intel HD Graphics 520,2.2kg,7548000,0.5975
-"laptop 7,5 juta ssd 256gb",with_expansion,3,53,HP,255 G6,Notebook,15.6 inch Full HD 1920x1080,4GB,256GB SSD,AMD Radeon R4 Graphics,1.86kg,6774330,0.5731
-"laptop 7,5 juta ssd 256gb",with_expansion,4,318,Acer,ES1-523-84K7 (A8-7410/8GB/256GB/FHD/W10),Notebook,15.6 inch Full HD 1920x1080,8GB,256GB SSD,AMD Radeon R5,2.23kg,7973000,0.5619
-"laptop 7,5 juta ssd 256gb",with_expansion,5,544,HP,250 G6,Notebook,15.6 inch Full HD 1920x1080,4GB,256GB SSD,Intel HD Graphics 405,1.86kg,6782830,0.5606
-kisaran 10 juta ram 8gb,no_expansion,1,218,Lenovo,IdeaPad 320-15IKBN,Notebook,15.6 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,2.2kg,9333000,0.7713
-kisaran 10 juta ram 8gb,no_expansion,2,25,HP,15-BS101nv (i7-8550U/8GB/256GB/FHD/W10),Ultrabook,15.6 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,1.91kg,11203000,0.7628
-kisaran 10 juta ram 8gb,no_expansion,3,1266,Lenovo,V510-15IKB (i5-7200U/8GB/256GB/FHD/No,Notebook,15.6 inch IPS Panel Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,2.3kg,9741000,0.7601
-kisaran 10 juta ram 8gb,no_expansion,4,3,HP,250 G6,Notebook,15.6 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,1.86kg,9775000,0.7578
-kisaran 10 juta ram 8gb,no_expansion,5,1188,HP,250 G5,Notebook,15.6 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 520,1.96kg,11543000,0.7382
-kisaran 10 juta ram 8gb,with_expansion,1,218,Lenovo,IdeaPad 320-15IKBN,Notebook,15.6 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,2.2kg,9333000,0.7713
-kisaran 10 juta ram 8gb,with_expansion,2,25,HP,15-BS101nv (i7-8550U/8GB/256GB/FHD/W10),Ultrabook,15.6 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,1.91kg,11203000,0.7628
-kisaran 10 juta ram 8gb,with_expansion,3,1266,Lenovo,V510-15IKB (i5-7200U/8GB/256GB/FHD/No,Notebook,15.6 inch IPS Panel Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,2.3kg,9741000,0.7601
-kisaran 10 juta ram 8gb,with_expansion,4,3,HP,250 G6,Notebook,15.6 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 620,1.86kg,9775000,0.7578
-kisaran 10 juta ram 8gb,with_expansion,5,1188,HP,250 G5,Notebook,15.6 inch Full HD 1920x1080,8GB,256GB SSD,Intel HD Graphics 520,1.96kg,11543000,0.7382
-"berat maksimal 1,5 kg ssd 256gb",no_expansion,1,94,HP,Probook 430,Notebook,13.3 inch Full HD 1920x1080,16GB,512GB SSD,Intel UHD Graphics 620,1.49kg,20349000,0.9701
-"berat maksimal 1,5 kg ssd 256gb",no_expansion,2,113,Asus,VivoBook S15,Ultrabook,15.6 inch Full HD 1920x1080,16GB,256GB SSD +  1TB HDD,Nvidia GeForce MX150,1.5kg,21454000,0.9662
-"berat maksimal 1,5 kg ssd 256gb",no_expansion,3,9,Asus,ZenBook UX430UN,Ultrabook,14.0 inch Full HD 1920x1080,16GB,512GB SSD,Nvidia GeForce MX150,1.3kg,25415000,0.9383
-"berat maksimal 1,5 kg ssd 256gb",no_expansion,4,1257,Lenovo,ThinkPad 13,Notebook,13.3 inch IPS Panel Full HD 1920x1080,16GB,512GB SSD,Intel HD Graphics 620,1.4kg,25483000,0.9376
-"berat maksimal 1,5 kg ssd 256gb",no_expansion,5,1289,Lenovo,Yoga 900-13ISK,2 in 1 Convertible,13.3 inch IPS Panel Quad HD+ / Touchscreen 3200x1800,16GB,512GB SSD,Intel HD Graphics 520,1.3kg,25483000,0.9376
-"berat maksimal 1,5 kg ssd 256gb",with_expansion,1,94,HP,Probook 430,Notebook,13.3 inch Full HD 1920x1080,16GB,512GB SSD,Intel UHD Graphics 620,1.49kg,20349000,0.9701
-"berat maksimal 1,5 kg ssd 256gb",with_expansion,2,113,Asus,VivoBook S15,Ultrabook,15.6 inch Full HD 1920x1080,16GB,256GB SSD +  1TB HDD,Nvidia GeForce MX150,1.5kg,21454000,0.9662
-"berat maksimal 1,5 kg ssd 256gb",with_expansion,3,9,Asus,ZenBook UX430UN,Ultrabook,14.0 inch Full HD 1920x1080,16GB,512GB SSD,Nvidia GeForce MX150,1.3kg,25415000,0.9383
-"berat maksimal 1,5 kg ssd 256gb",with_expansion,4,1257,Lenovo,ThinkPad 13,Notebook,13.3 inch IPS Panel Full HD 1920x1080,16GB,512GB SSD,Intel HD Graphics 620,1.4kg,25483000,0.9376
-"berat maksimal 1,5 kg ssd 256gb",with_expansion,5,1289,Lenovo,Yoga 900-13ISK,2 in 1 Convertible,13.3 inch IPS Panel Quad HD+ / Touchscreen 3200x1800,16GB,512GB SSD,Intel HD Graphics 520,1.3kg,25483000,0.9376
-yang paling murah di bawah 8 juta,no_expansion,1,1233,Acer,C740-C9QX (3205U/2GB/32GB/Chrome,Netbook,11.6 inch 1366x768,2GB,32GB SSD,Intel HD Graphics,1.3kg,2958000,0.8875
-yang paling murah di bawah 8 juta,no_expansion,2,21,Asus,Vivobook E200HA,Netbook,11.6 inch 1366x768,2GB,32GB Flash Storage,Intel HD Graphics 400,0.98kg,3262300,0.8834
-yang paling murah di bawah 8 juta,no_expansion,3,1135,Vero,V131 (X5-Z8350/4GB/32GB/FHD/W10),Notebook,13.3 inch Full HD 1920x1080,4GB,32GB Flash Storage,Intel HD Graphics 400,1.35kg,3332000,0.8943
-yang paling murah di bawah 8 juta,no_expansion,4,32,Asus,E402WA-GA010T (E2-6110/2GB/32GB/W10),Notebook,14.0 inch 1366x768,2GB,32GB Flash Storage,AMD Radeon R2,1.65kg,3383000,0.8751
-yang paling murah di bawah 8 juta,no_expansion,5,295,Acer,Chromebook C910-C2ST,Notebook,15.6 inch 1366x768,2GB,16GB SSD,Intel HD Graphics,2.19kg,3383000,0.8751
-yang paling murah di bawah 8 juta,with_expansion,1,1233,Acer,C740-C9QX (3205U/2GB/32GB/Chrome,Netbook,11.6 inch 1366x768,2GB,32GB SSD,Intel HD Graphics,1.3kg,2958000,0.8875
-yang paling murah di bawah 8 juta,with_expansion,2,21,Asus,Vivobook E200HA,Netbook,11.6 inch 1366x768,2GB,32GB Flash Storage,Intel HD Graphics 400,0.98kg,3262300,0.8834
-yang paling murah di bawah 8 juta,with_expansion,3,1135,Vero,V131 (X5-Z8350/4GB/32GB/FHD/W10),Notebook,13.3 inch Full HD 1920x1080,4GB,32GB Flash Storage,Intel HD Graphics 400,1.35kg,3332000,0.8943
-yang paling murah di bawah 8 juta,with_expansion,4,32,Asus,E402WA-GA010T (E2-6110/2GB/32GB/W10),Notebook,14.0 inch 1366x768,2GB,32GB Flash Storage,AMD Radeon R2,1.65kg,3383000,0.8751
-yang paling murah di bawah 8 juta,with_expansion,5,295,Acer,Chromebook C910-C2ST,Notebook,15.6 inch 1366x768,2GB,16GB SSD,Intel HD Graphics,2.19kg,3383000,0.8751
+query,mode,rank,product_id,brand,name,category,display,cpu,ram,storage,gpu,weight,price_idr,score
+laptop gaming murah,no_expansion,1,agg_5329,HP,Pavilion Gaming,Gaming,15.6 inch 1920x1080,Intel Core i5,8GB,1TB HDD,NVIDIA GeForce GTX 1050,2.2kg,7184000,0.5287
+laptop gaming murah,no_expansion,2,agg_7122,Lenovo,IdeaPad Gaming 3 Intel,Gaming,,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,9878100,0.488
+laptop gaming murah,no_expansion,3,agg_7087,Acer,Aspire 5 Gaming,Gaming,,Intel Core i5,16GB,512GB SSD,Intel Integrated Graphics,,10828100,0.4767
+laptop gaming murah,no_expansion,4,agg_7315,Lenovo,Ideapad Gaming 3,Gaming,,AMD Ryzen 5,8GB,512GB SSD,AMD Radeon Graphics,,10108000,0.4675
+laptop gaming murah,no_expansion,5,agg_7129,Asus,TUF Gaming F15,Gaming,,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,9878100,0.4653
+laptop gaming murah,stemming_only,1,agg_5329,HP,Pavilion Gaming,Gaming,15.6 inch 1920x1080,Intel Core i5,8GB,1TB HDD,NVIDIA GeForce GTX 1050,2.2kg,7184000,0.5287
+laptop gaming murah,stemming_only,2,agg_7122,Lenovo,IdeaPad Gaming 3 Intel,Gaming,,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,9878100,0.488
+laptop gaming murah,stemming_only,3,agg_7087,Acer,Aspire 5 Gaming,Gaming,,Intel Core i5,16GB,512GB SSD,Intel Integrated Graphics,,10828100,0.4767
+laptop gaming murah,stemming_only,4,agg_7315,Lenovo,Ideapad Gaming 3,Gaming,,AMD Ryzen 5,8GB,512GB SSD,AMD Radeon Graphics,,10108000,0.4675
+laptop gaming murah,stemming_only,5,agg_7129,Asus,TUF Gaming F15,Gaming,,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,9878100,0.4653
+laptop gaming murah,with_expansion,1,agg_5329,HP,Pavilion Gaming,Gaming,15.6 inch 1920x1080,Intel Core i5,8GB,1TB HDD,NVIDIA GeForce GTX 1050,2.2kg,7184000,0.5729
+laptop gaming murah,with_expansion,2,agg_7122,Lenovo,IdeaPad Gaming 3 Intel,Gaming,,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,9878100,0.4892
+laptop gaming murah,with_expansion,3,agg_7315,Lenovo,Ideapad Gaming 3,Gaming,,AMD Ryzen 5,8GB,512GB SSD,AMD Radeon Graphics,,10108000,0.4803
+laptop gaming murah,with_expansion,4,agg_7087,Acer,Aspire 5 Gaming,Gaming,,Intel Core i5,16GB,512GB SSD,Intel Integrated Graphics,,10828100,0.4781
+laptop gaming murah,with_expansion,5,agg_7165,Lenovo,Ideapad Gaming 3 AMD,Gaming,,AMD Ryzen 5,8GB,512GB SSD,AMD Radeon Graphics,,9308100,0.476
+edit video 16gb 15 inch,with_expansion,1,agg_6893,Asus,"VivoBook Pro 15 OLED Ultra Slim Laptop, 15.6â€ FHD Display, AMD",Gaming,15.6 inch,AMD Ryzen 7 5800H,16GB,512GB SSD,NVIDIA GeForce RTX 3050,,17503520,0.1577
+edit video 16gb 15 inch,with_expansion,2,agg_6815,Asus,"Vivobook Pro 15 OLED Laptop, 15.6” 2.8K OLED Display, AMD",Gaming,15.6 inch,AMD Ryzen 7 6800H,16GB,512GB SSD,Nvidia GeForce RTX 3050,,18399840,0.1269
+edit video 16gb 15 inch,with_expansion,3,agg_6813,Asus,"VivoBook Pro 15X OLED Laptop, 15.6” OLED Display, Intel",Gaming,15.6 inch,Intel Core i7 12650H,16GB,1TB SSD,NVIDIA GeForce RTX 3060,,25599840,0.1214
+edit video 16gb 15 inch,with_expansion,4,agg_1444,Lenovo,Thinkpad P51s,Workstation,15.6 inch IPS Panel 4K Ultra HD 3840x2160,Intel Core i7 7600U 2.8GHz,16GB,1TB SSD,Nvidia Quadro M520M,2.5kg,56083000,0.1191
+edit video 16gb 15 inch,with_expansion,5,agg_0322,HP,Victus 15 Amd,Gaming,15.6 inch IPS Panel Full HD 1920x1080 144Hz,AMD Ryzen 7 7445HS,16GB,512GB SSD,Nvidia GeForce RTX 4050,,18799000,0.1184
+kuliah ringan di bawah 8 juta,with_expansion,1,agg_4703,HP,Envy,Ultrabook,13.3 inch,Intel Core i5,8GB,256GB SSD,Intel Integrated Graphics,1.3kg,4784000,0.4632
+kuliah ringan di bawah 8 juta,with_expansion,2,agg_5875,Lenovo,Ideapad 14.0,Ultrabook,14 inch 1366x768,Intel Celeron N4020,4GB,64GB SSD,Intel UHD Graphics,1.4kg,2718400,0.4337
+kuliah ringan di bawah 8 juta,with_expansion,3,agg_4531,Lenovo,Thinkpad X390,Ultrabook,13.3 inch 1920x1080,Intel Core i5,,512GB SSD,Intel HD Graphics 520,1.2kg,3439200,0.3911
+kuliah ringan di bawah 8 juta,with_expansion,4,agg_4644,Samsung,Galaxy Chromebook 2,Ultrabook,13 inch 1920x1080,Intel Core i3,8GB,128GB Flash Storage,Intel Integrated Graphics,1.2kg,4319840,0.3741
+kuliah ringan di bawah 8 juta,with_expansion,5,agg_4167,Asus,5Z8N,Ultrabook,14 inch 1920x1080,Intel Core i3,16GB,512GB SSD,Intel UHD Graphics,1.4kg,3999840,0.3676
+coding ssd 512gb,with_expansion,1,agg_7342,Asus,Vivobook Ultra 14,Notebook,,Intel Core i5,16GB,512GB SSD,Intel Integrated Graphics,,10830000,0.3467
+coding ssd 512gb,with_expansion,2,agg_6664,Asus,"ZenBook 14 Ultra-Slim Laptop 14” FHD Display, AMD",Ultrabook,14 inch,AMD Ryzen 7 5800H,16GB,1TB SSD,AMD Radeon Vega 7,,15999840,0.3231
+coding ssd 512gb,with_expansion,3,agg_7312,Asus,VivoBook Ultra K14,Notebook,,AMD Ryzen 5,8GB,512GB SSD,AMD Radeon Graphics,,10621000,0.3119
+coding ssd 512gb,with_expansion,4,agg_6879,Asus,"ZenBook 14 Ultra-Slim Laptop 14” Full HD NanoEdge Display, Intel",Ultrabook,14 inch,Intel Core i7,8GB,512GB SSD,Intel Iris Xe Graphics,,11439680,0.2835
+coding ssd 512gb,with_expansion,5,agg_6246,MSI,"Modern 15 15.6"" Ultra Thin and Light Laptop AMD",Ultrabook,15.6 inch,AMD Ryzen 7 5700U,8GB,512GB SSD,AMD Radeon Graphics,,11775840,0.2832
+laptop 2 in 1 touch screen,no_expansion,1,agg_1831,Dell,Inspiron 5578,2 in 1 Convertible,15.6 inch Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,16GB,512GB SSD,Intel HD Graphics 620,2.09kg,20043000,0.9278
+laptop 2 in 1 touch screen,no_expansion,2,agg_3044,Asus,ZenBook Flip 13 OLED UX363EA-HP931W Intel,2 in 1 Convertible,13.3 inch Touchscreen OLED,Intel Core i7,16GB,512GB SSD,Intel Integrated Graphics,,21049060,0.9222
+laptop 2 in 1 touch screen,no_expansion,3,agg_0983,Dell,Inspiron 5379,2 in 1 Convertible,13.3 inch Full HD / Touchscreen 1920x1080,Intel Core i7 8550U 1.8GHz,16GB,512GB SSD,Intel UHD Graphics 620,1.62kg,21743000,0.9203
+laptop 2 in 1 touch screen,no_expansion,4,agg_1844,Dell,Inspiron 5579,2 in 1 Convertible,15.6 inch Full HD / Touchscreen 1920x1080,Intel Core i7 8550U 1.8GHz,16GB,512GB SSD,Intel UHD Graphics 620,2kg,21845000,0.9194
+laptop 2 in 1 touch screen,no_expansion,5,agg_2922,Asus,ZenBook Flip 13 OLED UX363EA-HP525T Intel,2 in 1 Convertible,13.3 inch Touchscreen OLED,Intel Core i7,16GB,512GB SSD,Intel Integrated Graphics,,22083000,0.9184
+laptop 2 in 1 touch screen,stemming_only,1,agg_1831,Dell,Inspiron 5578,2 in 1 Convertible,15.6 inch Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,16GB,512GB SSD,Intel HD Graphics 620,2.09kg,20043000,0.9278
+laptop 2 in 1 touch screen,stemming_only,2,agg_3044,Asus,ZenBook Flip 13 OLED UX363EA-HP931W Intel,2 in 1 Convertible,13.3 inch Touchscreen OLED,Intel Core i7,16GB,512GB SSD,Intel Integrated Graphics,,21049060,0.9222
+laptop 2 in 1 touch screen,stemming_only,3,agg_0983,Dell,Inspiron 5379,2 in 1 Convertible,13.3 inch Full HD / Touchscreen 1920x1080,Intel Core i7 8550U 1.8GHz,16GB,512GB SSD,Intel UHD Graphics 620,1.62kg,21743000,0.9203
+laptop 2 in 1 touch screen,stemming_only,4,agg_1844,Dell,Inspiron 5579,2 in 1 Convertible,15.6 inch Full HD / Touchscreen 1920x1080,Intel Core i7 8550U 1.8GHz,16GB,512GB SSD,Intel UHD Graphics 620,2kg,21845000,0.9194
+laptop 2 in 1 touch screen,stemming_only,5,agg_2922,Asus,ZenBook Flip 13 OLED UX363EA-HP525T Intel,2 in 1 Convertible,13.3 inch Touchscreen OLED,Intel Core i7,16GB,512GB SSD,Intel Integrated Graphics,,22083000,0.9184
+laptop 2 in 1 touch screen,with_expansion,1,agg_1831,Dell,Inspiron 5578,2 in 1 Convertible,15.6 inch Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,16GB,512GB SSD,Intel HD Graphics 620,2.09kg,20043000,0.9278
+laptop 2 in 1 touch screen,with_expansion,2,agg_3044,Asus,ZenBook Flip 13 OLED UX363EA-HP931W Intel,2 in 1 Convertible,13.3 inch Touchscreen OLED,Intel Core i7,16GB,512GB SSD,Intel Integrated Graphics,,21049060,0.9222
+laptop 2 in 1 touch screen,with_expansion,3,agg_0983,Dell,Inspiron 5379,2 in 1 Convertible,13.3 inch Full HD / Touchscreen 1920x1080,Intel Core i7 8550U 1.8GHz,16GB,512GB SSD,Intel UHD Graphics 620,1.62kg,21743000,0.9203
+laptop 2 in 1 touch screen,with_expansion,4,agg_1844,Dell,Inspiron 5579,2 in 1 Convertible,15.6 inch Full HD / Touchscreen 1920x1080,Intel Core i7 8550U 1.8GHz,16GB,512GB SSD,Intel UHD Graphics 620,2kg,21845000,0.9194
+laptop 2 in 1 touch screen,with_expansion,5,agg_2922,Asus,ZenBook Flip 13 OLED UX363EA-HP525T Intel,2 in 1 Convertible,13.3 inch Touchscreen OLED,Intel Core i7,16GB,512GB SSD,Intel Integrated Graphics,,22083000,0.9184
+laptop macbook,no_expansion,1,agg_3449,Apple,MacBook Pro Intel,Ultrabook,13.3 inch,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,13675820,0.4017
+laptop macbook,no_expansion,2,agg_2919,Apple,MacBook Intel,Ultrabook,12 inch,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,11639050,0.3861
+laptop macbook,no_expansion,3,agg_2709,Apple,MacBook Air Intel,Ultrabook,13.3 inch,Intel Core i5,16GB,512GB SSD,Intel Integrated Graphics,,15044830,0.3744
+laptop macbook,no_expansion,4,agg_3442,Apple,MacBook Air i5,Ultrabook,13.3 inch,Intel Core i5,4GB,256GB SSD,Intel Integrated Graphics,,5508000,0.3533
+laptop macbook,no_expansion,5,agg_2954,Apple,MacBook Pro Touch Bar Intel,Ultrabook,15 inch,Intel Core i7,16GB,512GB SSD,Intel Integrated Graphics,,16781550,0.3059
+laptop macbook,stemming_only,1,agg_3449,Apple,MacBook Pro Intel,Ultrabook,13.3 inch,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,13675820,0.4017
+laptop macbook,stemming_only,2,agg_2919,Apple,MacBook Intel,Ultrabook,12 inch,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,11639050,0.3861
+laptop macbook,stemming_only,3,agg_2709,Apple,MacBook Air Intel,Ultrabook,13.3 inch,Intel Core i5,16GB,512GB SSD,Intel Integrated Graphics,,15044830,0.3744
+laptop macbook,stemming_only,4,agg_3442,Apple,MacBook Air i5,Ultrabook,13.3 inch,Intel Core i5,4GB,256GB SSD,Intel Integrated Graphics,,5508000,0.3533
+laptop macbook,stemming_only,5,agg_2954,Apple,MacBook Pro Touch Bar Intel,Ultrabook,15 inch,Intel Core i7,16GB,512GB SSD,Intel Integrated Graphics,,16781550,0.3059
+laptop macbook,with_expansion,1,agg_3449,Apple,MacBook Pro Intel,Ultrabook,13.3 inch,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,13675820,0.5362
+laptop macbook,with_expansion,2,agg_2919,Apple,MacBook Intel,Ultrabook,12 inch,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,11639050,0.5154
+laptop macbook,with_expansion,3,agg_2709,Apple,MacBook Air Intel,Ultrabook,13.3 inch,Intel Core i5,16GB,512GB SSD,Intel Integrated Graphics,,15044830,0.4998
+laptop macbook,with_expansion,4,agg_3442,Apple,MacBook Air i5,Ultrabook,13.3 inch,Intel Core i5,4GB,256GB SSD,Intel Integrated Graphics,,5508000,0.4716
+laptop macbook,with_expansion,5,agg_2954,Apple,MacBook Pro Touch Bar Intel,Ultrabook,15 inch,Intel Core i7,16GB,512GB SSD,Intel Integrated Graphics,,16781550,0.4083
+"buat kuliah, nggak buat gaming",with_expansion,1,agg_7271,HP,Laptop,Ultrabook,,AMD Ryzen 3,8GB,512GB SSD,AMD Radeon Graphics,,7598100,0.4909
+"buat kuliah, nggak buat gaming",with_expansion,2,agg_7364,HP,Intel,Ultrabook,,Intel Core i3,8GB,256GB SSD,Intel Integrated Graphics,,7562000,0.4243
+"buat kuliah, nggak buat gaming",with_expansion,3,agg_7275,Dell,Inspiron,Ultrabook,,Intel Core i3,8GB,256GB SSD,Intel Integrated Graphics,,8170000,0.3785
+"buat kuliah, nggak buat gaming",with_expansion,4,agg_7355,HP,15s,Ultrabook,,Intel Core i3,8GB,512GB SSD,Intel Integrated Graphics,,9023100,0.375
+"buat kuliah, nggak buat gaming",with_expansion,5,agg_7120,Lenovo,IdeaPad 3,Ultrabook,,Intel Core i3,8GB,512GB SSD,Intel Integrated Graphics,,7598100,0.3608
+bukan laptop gaming,no_expansion,1,agg_4829,Asus,Chromebook CX9 CX9400CEA,Ultrabook,14 inch 1920x1080,apple ci7,16GB,512GB SSD,Intel Iris Xe Graphics,1.15kg,3264000,0.9878
+bukan laptop gaming,no_expansion,2,agg_5750,Lenovo,Thinkpad ThinkPad T470s,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,1.3kg,3294240,0.9876
+bukan laptop gaming,no_expansion,3,agg_4293,Dell,Latitude 7400,Ultrabook,14 inch 1920x1080,Intel Core i7 8665U,16GB,256GB SSD,i7-8665U,1.36kg,3327840,0.9874
+bukan laptop gaming,no_expansion,4,agg_5550,Dell,Xps7390-7954Slv-Pus,Ultrabook,13.4 inch 1920x1200,Intel Core i7,32GB,512GB SSD,Intel® Iris Plus Graphics,1.32kg,3328000,0.9874
+bukan laptop gaming,no_expansion,5,agg_4890,Dell,Latitude 7300,Ultrabook,13.3 inch 1920x1080,Intel Core i7 8665,16GB,16GB SSD,i7-8665,1.25kg,3454080,0.9866
+bukan laptop gaming,stemming_only,1,agg_4829,Asus,Chromebook CX9 CX9400CEA,Ultrabook,14 inch 1920x1080,apple ci7,16GB,512GB SSD,Intel Iris Xe Graphics,1.15kg,3264000,0.9878
+bukan laptop gaming,stemming_only,2,agg_5750,Lenovo,Thinkpad ThinkPad T470s,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,1.3kg,3294240,0.9876
+bukan laptop gaming,stemming_only,3,agg_4293,Dell,Latitude 7400,Ultrabook,14 inch 1920x1080,Intel Core i7 8665U,16GB,256GB SSD,i7-8665U,1.36kg,3327840,0.9874
+bukan laptop gaming,stemming_only,4,agg_5550,Dell,Xps7390-7954Slv-Pus,Ultrabook,13.4 inch 1920x1200,Intel Core i7,32GB,512GB SSD,Intel® Iris Plus Graphics,1.32kg,3328000,0.9874
+bukan laptop gaming,stemming_only,5,agg_4890,Dell,Latitude 7300,Ultrabook,13.3 inch 1920x1080,Intel Core i7 8665,16GB,16GB SSD,i7-8665,1.25kg,3454080,0.9866
+bukan laptop gaming,with_expansion,1,agg_4829,Asus,Chromebook CX9 CX9400CEA,Ultrabook,14 inch 1920x1080,apple ci7,16GB,512GB SSD,Intel Iris Xe Graphics,1.15kg,3264000,0.9878
+bukan laptop gaming,with_expansion,2,agg_5750,Lenovo,Thinkpad ThinkPad T470s,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,1.3kg,3294240,0.9876
+bukan laptop gaming,with_expansion,3,agg_4293,Dell,Latitude 7400,Ultrabook,14 inch 1920x1080,Intel Core i7 8665U,16GB,256GB SSD,i7-8665U,1.36kg,3327840,0.9874
+bukan laptop gaming,with_expansion,4,agg_5550,Dell,Xps7390-7954Slv-Pus,Ultrabook,13.4 inch 1920x1200,Intel Core i7,32GB,512GB SSD,Intel® Iris Plus Graphics,1.32kg,3328000,0.9874
+bukan laptop gaming,with_expansion,5,agg_4890,Dell,Latitude 7300,Ultrabook,13.3 inch 1920x1080,Intel Core i7 8665,16GB,16GB SSD,i7-8665,1.25kg,3454080,0.9866
+laptop kerja kantoran tahan lama,with_expansion,1,agg_7256,Lenovo,ThinkPad 15 Intel,Ultrabook,,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,9688100,0.3648
+laptop kerja kantoran tahan lama,with_expansion,2,agg_7271,HP,Laptop,Ultrabook,,AMD Ryzen 3,8GB,512GB SSD,AMD Radeon Graphics,,7598100,0.3329
+laptop kerja kantoran tahan lama,with_expansion,3,agg_6995,HP,Intel,Ultrabook,,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,9308100,0.3125
+laptop kerja kantoran tahan lama,with_expansion,4,agg_7361,Lenovo,ThinkPad E14 Intel,Ultrabook,,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,12918100,0.31
+laptop kerja kantoran tahan lama,with_expansion,5,agg_7353,Lenovo,ThinkPad E14,Ultrabook,,AMD Ryzen 5,8GB,512GB SSD,AMD Radeon Graphics,,14321250,0.301
+untuk mahasiswa desain grafis,with_expansion,1,agg_6113,MSI,"WS76 Workstation Laptop: 17.3"" 144Hz FHD 1080p, Intel",Workstation,17.3 inch,Intel Core i7 11800H,32GB,1TB SSD,NVIDIA Quadro RTX A3000,,33351200,0.2854
+untuk mahasiswa desain grafis,with_expansion,2,agg_6095,MSI,"WF76 Workstation Laptop: 17.3"" 144Hz FHD 1080p, Intel",Workstation,17.3 inch,Intel Core i7 11800H,16GB,1TB SSD,NVIDIA Quadro A2000,,26536320,0.2683
+untuk mahasiswa desain grafis,with_expansion,3,agg_1624,HP,ZBook Studio,Workstation,15.6 inch IPS Panel Full HD 1920x1080,Intel Core i7 6820HQ 2.7GHz,8GB,8GB SSD,Nvidia Quadro M1000M,2kg,38233000,0.2499
+untuk mahasiswa desain grafis,with_expansion,4,agg_1457,HP,ZBook 15,Workstation,15.6 inch IPS Panel Full HD 1920x1080,Intel Core i7 6700HQ 2.6GHz,8GB,256GB SSD,Nvidia Quadro M1000M,2.59kg,26537000,0.2487
+untuk mahasiswa desain grafis,with_expansion,5,agg_1132,Dell,Precision 5520,Workstation,15.6 inch IPS Panel Full HD 1920x1080,Intel Core i7 6820HQ 2.7GHz,8GB,256GB SSD,Nvidia Quadro M1200,2kg,36295000,0.246
+laptop buat anak sekolah daring hemat,with_expansion,1,agg_7313,Asus,VivoBook 14,Ultrabook,,Intel Pentium,4GB,256GB SSD,Intel Integrated Graphics,,5508100,0.5831
+laptop buat anak sekolah daring hemat,with_expansion,2,agg_3840,HP,"15"" Laptop",Notebook,15 inch 1366x768,Intel Pentium,8GB,128GB SSD,Intel,,3184000,0.5773
+laptop buat anak sekolah daring hemat,with_expansion,3,agg_7335,Acer,Aspire 3,Notebook,,AMD Ryzen 3,4GB,1TB HDD,AMD Radeon Graphics,,5301000,0.5689
+laptop buat anak sekolah daring hemat,with_expansion,4,agg_7010,Dell,Inspiron,Ultrabook,,Intel Pentium,8GB,256GB SSD,Intel Integrated Graphics,,5658200,0.5557
+laptop buat anak sekolah daring hemat,with_expansion,5,agg_5519,HP,Intel 4ND16UA,Notebook,15.6 inch 1366x768,Intel Pentium,4GB,1TB HDD,Intel,1.86kg,3984000,0.539
+perangkat ringan buat dibawa bepergian,with_expansion,1,agg_5875,Lenovo,Ideapad 14.0,Ultrabook,14 inch 1366x768,Intel Celeron N4020,4GB,64GB SSD,Intel UHD Graphics,1.4kg,2718400,0.4645
+perangkat ringan buat dibawa bepergian,with_expansion,2,agg_4703,HP,Envy,Ultrabook,13.3 inch,Intel Core i5,8GB,256GB SSD,Intel Integrated Graphics,1.3kg,4784000,0.4453
+perangkat ringan buat dibawa bepergian,with_expansion,3,agg_1128,Asus,Zenbook Flip,Ultrabook,13.3 inch Full HD / Touchscreen 1920x1080,Intel Core i7 7500U 2.7GHz,16GB,512GB SSD,Intel HD Graphics 620,1.1kg,29731300,0.4143
+perangkat ringan buat dibawa bepergian,with_expansion,4,agg_4040,Dell,Latitude 5330,Ultrabook,13.3 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel Iris Xe Graphics,1.2kg,12799680,0.4005
+perangkat ringan buat dibawa bepergian,with_expansion,5,agg_4531,Lenovo,Thinkpad X390,Ultrabook,13.3 inch 1920x1080,Intel Core i5,,512GB SSD,Intel HD Graphics 520,1.2kg,3439200,0.3907
+laptop untuk mahasiswa arsitektur 3d,with_expansion,1,agg_6113,MSI,"WS76 Workstation Laptop: 17.3"" 144Hz FHD 1080p, Intel",Workstation,17.3 inch,Intel Core i7 11800H,32GB,1TB SSD,NVIDIA Quadro RTX A3000,,33351200,0.299
+laptop untuk mahasiswa arsitektur 3d,with_expansion,2,agg_6095,MSI,"WF76 Workstation Laptop: 17.3"" 144Hz FHD 1080p, Intel",Workstation,17.3 inch,Intel Core i7 11800H,16GB,1TB SSD,NVIDIA Quadro A2000,,26536320,0.2802
+laptop untuk mahasiswa arsitektur 3d,with_expansion,3,agg_1449,HP,Zbook 17,Workstation,17.3 inch IPS Panel Full HD 1920x1080,Intel Xeon E3-1535M v5 2.9GHz,16GB,256GB SSD,Nvidia Quadro M2000M,3kg,74613000,0.2754
+laptop untuk mahasiswa arsitektur 3d,with_expansion,4,agg_6893,Asus,"VivoBook Pro 15 OLED Ultra Slim Laptop, 15.6â€ FHD Display, AMD",Gaming,15.6 inch,AMD Ryzen 7 5800H,16GB,512GB SSD,NVIDIA GeForce RTX 3050,,17503520,0.261
+laptop untuk mahasiswa arsitektur 3d,with_expansion,5,agg_1624,HP,ZBook Studio,Workstation,15.6 inch IPS Panel Full HD 1920x1080,Intel Core i7 6820HQ 2.7GHz,8GB,8GB SSD,Nvidia Quadro M1000M,2kg,38233000,0.2602
+laptop baterai awet untuk rapat zoom,with_expansion,1,agg_6270,Acer,"Swift 3 Intel Evo Thin & Light Laptop | 14.0"" Full HD IPS | Intel",Ultrabook,14 inch,Intel Core i7,16GB,512GB SSD,Intel Iris Xe Graphics,,12224000,0.3835
+laptop baterai awet untuk rapat zoom,with_expansion,2,agg_7181,Acer,Swift 5,Ultrabook,,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,10353100,0.3667
+laptop baterai awet untuk rapat zoom,with_expansion,3,agg_7193,Acer,Swift Go 14,Ultrabook,,AMD Ryzen 5,8GB,512GB SSD,AMD Radeon Graphics,,10446200,0.3484
+laptop baterai awet untuk rapat zoom,with_expansion,4,agg_3449,Apple,MacBook Pro Intel,Ultrabook,13.3 inch,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,13675820,0.3482
+laptop baterai awet untuk rapat zoom,with_expansion,5,agg_3440,Apple,MacBook Air Intel,Ultrabook,13.3 inch,Intel Core i3,8GB,256GB SSD,Intel Integrated Graphics,,12070000,0.3481
+laptop untuk perkuliahan dan pemrograman,with_expansion,1,agg_7271,HP,Laptop,Ultrabook,,AMD Ryzen 3,8GB,512GB SSD,AMD Radeon Graphics,,7598100,0.3487
+laptop untuk perkuliahan dan pemrograman,with_expansion,2,agg_7336,Asus,Vivobook Ultra 14,Notebook,,Intel Core i3,8GB,512GB SSD,Intel Integrated Graphics,,8265000,0.3437
+laptop untuk perkuliahan dan pemrograman,with_expansion,3,agg_7270,Dell,Inspiron,Ultrabook,,AMD Ryzen 5,8GB,512GB SSD,AMD Radeon Graphics,,10068100,0.3277
+laptop untuk perkuliahan dan pemrograman,with_expansion,4,agg_6869,Asus,"ZenBook 14 Ultra-Slim Laptop 14” FHD Display, AMD",Ultrabook,14 inch,AMD Ryzen 5 5600H,8GB,512GB SSD,AMD Radeon Vega 7,,9408000,0.3242
+laptop untuk perkuliahan dan pemrograman,with_expansion,5,agg_7125,HP,15s,Ultrabook,,AMD Ryzen 5,16GB,512GB SSD,AMD Radeon Graphics,,9023100,0.3218
+laptop buat mendesain dan mengedit video,with_expansion,1,agg_6893,Asus,"VivoBook Pro 15 OLED Ultra Slim Laptop, 15.6â€ FHD Display, AMD",Gaming,15.6 inch,AMD Ryzen 7 5800H,16GB,512GB SSD,NVIDIA GeForce RTX 3050,,17503520,0.1488
+laptop buat mendesain dan mengedit video,with_expansion,2,agg_6113,MSI,"WS76 Workstation Laptop: 17.3"" 144Hz FHD 1080p, Intel",Workstation,17.3 inch,Intel Core i7 11800H,32GB,1TB SSD,NVIDIA Quadro RTX A3000,,33351200,0.1474
+laptop buat mendesain dan mengedit video,with_expansion,3,agg_6095,MSI,"WF76 Workstation Laptop: 17.3"" 144Hz FHD 1080p, Intel",Workstation,17.3 inch,Intel Core i7 11800H,16GB,1TB SSD,NVIDIA Quadro A2000,,26536320,0.1379
+laptop buat mendesain dan mengedit video,with_expansion,4,agg_6815,Asus,"Vivobook Pro 15 OLED Laptop, 15.6” 2.8K OLED Display, AMD",Gaming,15.6 inch,AMD Ryzen 7 6800H,16GB,512GB SSD,Nvidia GeForce RTX 3050,,18399840,0.1308
+laptop buat mendesain dan mengedit video,with_expansion,5,agg_6833,Asus,"VivoBook Pro 14 OLED Laptop, 14” 2.8K OLED Display, AMD",Gaming,14 inch,AMD Ryzen 7 6800H,16GB,1TB SSD,Nvidia GeForce RTX 3050,,19199840,0.1297
+rekomendasi perangkat pekerjaan akuntansi dan perpajakan,with_expansion,1,agg_7271,HP,Laptop,Ultrabook,,AMD Ryzen 3,8GB,512GB SSD,AMD Radeon Graphics,,7598100,0.4909
+rekomendasi perangkat pekerjaan akuntansi dan perpajakan,with_expansion,2,agg_7364,HP,Intel,Ultrabook,,Intel Core i3,8GB,256GB SSD,Intel Integrated Graphics,,7562000,0.4243
+rekomendasi perangkat pekerjaan akuntansi dan perpajakan,with_expansion,3,agg_7275,Dell,Inspiron,Ultrabook,,Intel Core i3,8GB,256GB SSD,Intel Integrated Graphics,,8170000,0.3785
+rekomendasi perangkat pekerjaan akuntansi dan perpajakan,with_expansion,4,agg_7355,HP,15s,Ultrabook,,Intel Core i3,8GB,512GB SSD,Intel Integrated Graphics,,9023100,0.375
+rekomendasi perangkat pekerjaan akuntansi dan perpajakan,with_expansion,5,agg_7120,Lenovo,IdeaPad 3,Ultrabook,,Intel Core i3,8GB,512GB SSD,Intel Integrated Graphics,,7598100,0.3608
+laptop ringan untuk pembelajaran mahasiswa,with_expansion,1,agg_5875,Lenovo,Ideapad 14.0,Ultrabook,14 inch 1366x768,Intel Celeron N4020,4GB,64GB SSD,Intel UHD Graphics,1.4kg,2718400,0.4866
+laptop ringan untuk pembelajaran mahasiswa,with_expansion,2,agg_4703,HP,Envy,Ultrabook,13.3 inch,Intel Core i5,8GB,256GB SSD,Intel Integrated Graphics,1.3kg,4784000,0.4763
+laptop ringan untuk pembelajaran mahasiswa,with_expansion,3,agg_4644,Samsung,Galaxy Chromebook 2,Ultrabook,13 inch 1920x1080,Intel Core i3,8GB,128GB Flash Storage,Intel Integrated Graphics,1.2kg,4319840,0.4119
+laptop ringan untuk pembelajaran mahasiswa,with_expansion,4,agg_4365,Lenovo,IdeaPad 1 14IGL7,Ultrabook,14 inch 1366x768,Intel Pentium,4GB,128GB SSD,intel pentium N5030,1.3kg,1632000,0.4041
+laptop ringan untuk pembelajaran mahasiswa,with_expansion,5,agg_4167,Asus,5Z8N,Ultrabook,14 inch 1920x1080,Intel Core i3,16GB,512GB SSD,Intel UHD Graphics,1.4kg,3999840,0.4009
+laptop tangguh buat pengolahan data dan kecerdasan buatan,with_expansion,1,agg_3910,Asus,Zenbook Pro 14 UX6404VI,Gaming,14.5 inch 2560x1600,Intel Core i9,32GB,1TB SSD,NVIDIA GeForce RTX 4070,1.59kg,24881440,0.2547
+laptop tangguh buat pengolahan data dan kecerdasan buatan,with_expansion,2,agg_6890,Asus,"ZenBook Pro 15 OLED Laptop 15.6” FHD Touch Display, AMD",Gaming,15.6 inch,AMD Ryzen 9 5900HX,16GB,1TB SSD,NVIDIA GeForce RTX 3050 Ti,,19199840,0.2543
+laptop tangguh buat pengolahan data dan kecerdasan buatan,with_expansion,3,agg_7310,Asus,ZenBook Pro 15,Ultrabook,,Intel Core i9,16GB,1TB SSD,Intel Integrated Graphics,,25952100,0.237
+laptop tangguh buat pengolahan data dan kecerdasan buatan,with_expansion,4,agg_2679,PcCom,Revolt 4060 Intel,Gaming,15.6 inch,Intel Core i7 13700H,32GB,1TB SSD,Nvidia GeForce RTX 4060,,32298300,0.2272
+laptop tangguh buat pengolahan data dan kecerdasan buatan,with_expansion,5,agg_5089,Asus,ZenBook Pro 15 UM535QE-XH91T-CTO,Gaming,15.6 inch 1920x1080,AMD Ryzen 9,16GB,1TB SSD,NVIDIA GeForce RTX 3050 Ti,2kg,22384000,0.2248
+laptop yang bisa dilipat untuk menggambar ilustrasi,with_expansion,1,agg_1784,Lenovo,ThinkPad P40,2 in 1 Convertible,14 inch IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 6600U 2.6GHz,8GB,512GB SSD,Nvidia Quadro M500M,1.8kg,34856460,0.1818
+laptop yang bisa dilipat untuk menggambar ilustrasi,with_expansion,2,agg_1020,Lenovo,Yoga 720,2 in 1 Convertible,15.6 inch IPS Panel Full HD / Touchscreen 1920x1080,Intel Core i7 7700HQ 2.8GHz,8GB,512GB SSD,Nvidia GeForce GTX 1050M,2kg,28883000,0.1476
+laptop yang bisa dilipat untuk menggambar ilustrasi,with_expansion,3,agg_6759,Asus,"ZenBook 2 in 1 15.6” FHD Touchscreen Laptop, AMD",2 in 1 Convertible,15.6 inch,AMD Ryzen 7 5700U,8GB,256GB SSD,NVIDIA GeForce MX 450,,10015840,0.1044
+laptop yang bisa dilipat untuk menggambar ilustrasi,with_expansion,4,agg_3666,Lenovo,Yoga Creator 7 15IMH05 Intel,2 in 1 Convertible,15.6 inch,Intel Core i7 10750H,16GB,512GB SSD,Nvidia GeForce GTX 1650,,13376280,0.1015
+laptop yang bisa dilipat untuk menggambar ilustrasi,with_expansion,5,agg_5634,Lenovo,Yoga Yoga 9 14ITL5,2 in 1 Convertible,15.6 inch 1920x1080,Intel Core i7,12GB,1TB SSD,NVIDIA GeForce GTX 1650 Ti,2kg,15984000,0.0899
+ThinkPad RAM 16 GB,no_expansion,1,agg_4986,Lenovo,thinkpad Lenovo thinkpad,Notebook,15.6 inch 1920x1080,Intel Core i5 10210U,16GB,1TB SSD,Intel UHD Graphics,1.95kg,7984000,0.4748
+ThinkPad RAM 16 GB,no_expansion,2,agg_5750,Lenovo,Thinkpad ThinkPad T470s,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,1.3kg,3294240,0.4501
+ThinkPad RAM 16 GB,no_expansion,3,agg_4154,Lenovo,ThinkPad E15 ThinkPad E16,Notebook,15.6 inch 1920x1080,AMD Ryzen 5,16GB,,AMD Radeon Graphics,1.7kg,11039840,0.4323
+ThinkPad RAM 16 GB,no_expansion,4,agg_5381,Lenovo,ThinkPad T480s Lenovo Thinkpad,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,500GB SSD,Intel UHD Graphics 620,1.32kg,5608800,0.4042
+ThinkPad RAM 16 GB,no_expansion,5,agg_4401,Lenovo,ThinkPad T14s Lenovo thinkpad,Ultrabook,14 inch 1920x1080,apple ci7,16GB,512GB SSD,Intel Iris Xe Graphics,1.12kg,12574720,0.4022
+ThinkPad RAM 16 GB,stemming_only,1,agg_4986,Lenovo,thinkpad Lenovo thinkpad,Notebook,15.6 inch 1920x1080,Intel Core i5 10210U,16GB,1TB SSD,Intel UHD Graphics,1.95kg,7984000,0.4748
+ThinkPad RAM 16 GB,stemming_only,2,agg_5750,Lenovo,Thinkpad ThinkPad T470s,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,1.3kg,3294240,0.4501
+ThinkPad RAM 16 GB,stemming_only,3,agg_4154,Lenovo,ThinkPad E15 ThinkPad E16,Notebook,15.6 inch 1920x1080,AMD Ryzen 5,16GB,,AMD Radeon Graphics,1.7kg,11039840,0.4323
+ThinkPad RAM 16 GB,stemming_only,4,agg_5381,Lenovo,ThinkPad T480s Lenovo Thinkpad,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,500GB SSD,Intel UHD Graphics 620,1.32kg,5608800,0.4042
+ThinkPad RAM 16 GB,stemming_only,5,agg_4401,Lenovo,ThinkPad T14s Lenovo thinkpad,Ultrabook,14 inch 1920x1080,apple ci7,16GB,512GB SSD,Intel Iris Xe Graphics,1.12kg,12574720,0.4022
+ThinkPad RAM 16 GB,with_expansion,1,agg_4986,Lenovo,thinkpad Lenovo thinkpad,Notebook,15.6 inch 1920x1080,Intel Core i5 10210U,16GB,1TB SSD,Intel UHD Graphics,1.95kg,7984000,0.5345
+ThinkPad RAM 16 GB,with_expansion,2,agg_5750,Lenovo,Thinkpad ThinkPad T470s,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,1.3kg,3294240,0.5002
+ThinkPad RAM 16 GB,with_expansion,3,agg_5381,Lenovo,ThinkPad T480s Lenovo Thinkpad,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,500GB SSD,Intel UHD Graphics 620,1.32kg,5608800,0.4656
+ThinkPad RAM 16 GB,with_expansion,4,agg_7328,Lenovo,ThinkPad E14,Ultrabook,,Intel Core i7,16GB,1TB SSD,Intel Integrated Graphics,,18238100,0.4486
+ThinkPad RAM 16 GB,with_expansion,5,agg_4154,Lenovo,ThinkPad E15 ThinkPad E16,Notebook,15.6 inch 1920x1080,AMD Ryzen 5,16GB,,AMD Radeon Graphics,1.7kg,11039840,0.4483
+Asus ROG gaming,no_expansion,1,agg_5628,Asus,ROG ROG Strix G15,Gaming,15.6 inch 1920x1080,Intel Core i7,8GB,512GB SSD,NVIDIA GeForce GTX 1650 Ti,2.4kg,11039840,0.4634
+Asus ROG gaming,no_expansion,2,agg_4772,Asus,Rog Asus ROG Strix,Gaming,17.3 inch 1920x1080,AMD Ryzen 7 4800H,16GB,512GB SSD,NVIDIA GeForce RTX 3060,2.7kg,15184000,0.442
+Asus ROG gaming,no_expansion,3,agg_7295,Asus,ROG Strix G16,Gaming,,Intel Core i5,16GB,1TB SSD,Intel Integrated Graphics,,18601000,0.4063
+Asus ROG gaming,no_expansion,4,agg_7023,Asus,ROG Strix G15,Gaming,,AMD Ryzen 7,16GB,512GB SSD,AMD Radeon Graphics,,15958100,0.3866
+Asus ROG gaming,no_expansion,5,agg_7366,Asus,ROG Strix SCAR 15,Gaming,,Intel Core i9,32GB,1TB SSD,Intel Integrated Graphics,,37620000,0.3775
+Asus ROG gaming,stemming_only,1,agg_5628,Asus,ROG ROG Strix G15,Gaming,15.6 inch 1920x1080,Intel Core i7,8GB,512GB SSD,NVIDIA GeForce GTX 1650 Ti,2.4kg,11039840,0.4634
+Asus ROG gaming,stemming_only,2,agg_4772,Asus,Rog Asus ROG Strix,Gaming,17.3 inch 1920x1080,AMD Ryzen 7 4800H,16GB,512GB SSD,NVIDIA GeForce RTX 3060,2.7kg,15184000,0.442
+Asus ROG gaming,stemming_only,3,agg_7295,Asus,ROG Strix G16,Gaming,,Intel Core i5,16GB,1TB SSD,Intel Integrated Graphics,,18601000,0.4063
+Asus ROG gaming,stemming_only,4,agg_7023,Asus,ROG Strix G15,Gaming,,AMD Ryzen 7,16GB,512GB SSD,AMD Radeon Graphics,,15958100,0.3866
+Asus ROG gaming,stemming_only,5,agg_7366,Asus,ROG Strix SCAR 15,Gaming,,Intel Core i9,32GB,1TB SSD,Intel Integrated Graphics,,37620000,0.3775
+Asus ROG gaming,with_expansion,1,agg_5628,Asus,ROG ROG Strix G15,Gaming,15.6 inch 1920x1080,Intel Core i7,8GB,512GB SSD,NVIDIA GeForce GTX 1650 Ti,2.4kg,11039840,0.5048
+Asus ROG gaming,with_expansion,2,agg_4772,Asus,Rog Asus ROG Strix,Gaming,17.3 inch 1920x1080,AMD Ryzen 7 4800H,16GB,512GB SSD,NVIDIA GeForce RTX 3060,2.7kg,15184000,0.4993
+Asus ROG gaming,with_expansion,3,agg_5061,Asus,Rog,Gaming,14 inch 1920x1080,AMD Ryzen 7 5800H,16GB,2TB SSD,NVIDIA GeForce RTX 3060,1.65kg,14399840,0.4238
+Asus ROG gaming,with_expansion,4,agg_6396,Asus,ROG Zephyrus G14 14-inch FHD,Gaming,14 inch,AMD Ryzen 7,8GB,512GB SSD,NVIDIA GeForce GTX 1650,,14080000,0.4224
+Asus ROG gaming,with_expansion,5,agg_7023,Asus,ROG Strix G15,Gaming,,AMD Ryzen 7,16GB,512GB SSD,AMD Radeon Graphics,,15958100,0.4123
+ASUS TUF RTX 4060,no_expansion,1,agg_2129,Asus,TUF Gaming F15 FX507ZV4-LP004 Intel,Gaming,15.6 inch,Intel Core i7 12700H,32GB,1TB SSD,Nvidia GeForce RTX 4060,,33983000,0.2687
+ASUS TUF RTX 4060,no_expansion,2,agg_2127,Asus,TUF Gaming F15 FX507ZV4-LP047 Intel,Gaming,15.6 inch,Intel Core i7 12700H,16GB,1TB SSD,Nvidia GeForce RTX 4060,,30583000,0.268
+ASUS TUF RTX 4060,no_expansion,3,agg_2194,Asus,TUF Gaming F17 FX707ZV4-HX004 Intel,Gaming,17.3 inch,Intel Core i7 12700H,32GB,1TB SSD,Nvidia GeForce RTX 4060,,33983000,0.2549
+ASUS TUF RTX 4060,no_expansion,4,agg_2475,Asus,Tuf Gaming A15 Fa507Nu-R77B46Cs1 Amd,Gaming,15.6 inch,AMD Ryzen 7 7735HS,16GB,512GB SSD,Nvidia GeForce RTX 4060,,25499320,0.2534
+ASUS TUF RTX 4060,no_expansion,5,agg_2828,Asus,TUF Gaming A15 TUF507NV-LP042 AMD,Gaming,15.6 inch,AMD Ryzen 7 7735HS,16GB,1TB SSD,Nvidia GeForce RTX 4060,,22695170,0.2492
+ASUS TUF RTX 4060,stemming_only,1,agg_2129,Asus,TUF Gaming F15 FX507ZV4-LP004 Intel,Gaming,15.6 inch,Intel Core i7 12700H,32GB,1TB SSD,Nvidia GeForce RTX 4060,,33983000,0.2687
+ASUS TUF RTX 4060,stemming_only,2,agg_2127,Asus,TUF Gaming F15 FX507ZV4-LP047 Intel,Gaming,15.6 inch,Intel Core i7 12700H,16GB,1TB SSD,Nvidia GeForce RTX 4060,,30583000,0.268
+ASUS TUF RTX 4060,stemming_only,3,agg_2194,Asus,TUF Gaming F17 FX707ZV4-HX004 Intel,Gaming,17.3 inch,Intel Core i7 12700H,32GB,1TB SSD,Nvidia GeForce RTX 4060,,33983000,0.2549
+ASUS TUF RTX 4060,stemming_only,4,agg_2475,Asus,Tuf Gaming A15 Fa507Nu-R77B46Cs1 Amd,Gaming,15.6 inch,AMD Ryzen 7 7735HS,16GB,512GB SSD,Nvidia GeForce RTX 4060,,25499320,0.2534
+ASUS TUF RTX 4060,stemming_only,5,agg_2828,Asus,TUF Gaming A15 TUF507NV-LP042 AMD,Gaming,15.6 inch,AMD Ryzen 7 7735HS,16GB,1TB SSD,Nvidia GeForce RTX 4060,,22695170,0.2492
+ASUS TUF RTX 4060,with_expansion,1,agg_2127,Asus,TUF Gaming F15 FX507ZV4-LP047 Intel,Gaming,15.6 inch,Intel Core i7 12700H,16GB,1TB SSD,Nvidia GeForce RTX 4060,,30583000,0.3166
+ASUS TUF RTX 4060,with_expansion,2,agg_2129,Asus,TUF Gaming F15 FX507ZV4-LP004 Intel,Gaming,15.6 inch,Intel Core i7 12700H,32GB,1TB SSD,Nvidia GeForce RTX 4060,,33983000,0.3058
+ASUS TUF RTX 4060,with_expansion,3,agg_2475,Asus,Tuf Gaming A15 Fa507Nu-R77B46Cs1 Amd,Gaming,15.6 inch,AMD Ryzen 7 7735HS,16GB,512GB SSD,Nvidia GeForce RTX 4060,,25499320,0.2994
+ASUS TUF RTX 4060,with_expansion,4,agg_0141,Asus,Tuf F15 Fx507Vv Intel I7 13620H,Gaming,15.6 inch IPS Panel Full HD 1920x1080 144Hz,Intel Core i7 13620H,16GB,1TB SSD,Nvidia GeForce RTX 4060,,24999000,0.2982
+ASUS TUF RTX 4060,with_expansion,5,agg_2828,Asus,TUF Gaming A15 TUF507NV-LP042 AMD,Gaming,15.6 inch,AMD Ryzen 7 7735HS,16GB,1TB SSD,Nvidia GeForce RTX 4060,,22695170,0.2944
+Lenovo ThinkPad tanpa HDD,no_expansion,1,agg_4986,Lenovo,thinkpad Lenovo thinkpad,Notebook,15.6 inch 1920x1080,Intel Core i5 10210U,16GB,1TB SSD,Intel UHD Graphics,1.95kg,7984000,0.4748
+Lenovo ThinkPad tanpa HDD,no_expansion,2,agg_5750,Lenovo,Thinkpad ThinkPad T470s,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,1.3kg,3294240,0.4501
+Lenovo ThinkPad tanpa HDD,no_expansion,3,agg_7256,Lenovo,ThinkPad 15 Intel,Ultrabook,,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,9688100,0.4372
+Lenovo ThinkPad tanpa HDD,no_expansion,4,agg_4154,Lenovo,ThinkPad E15 ThinkPad E16,Notebook,15.6 inch 1920x1080,AMD Ryzen 5,16GB,,AMD Radeon Graphics,1.7kg,11039840,0.4323
+Lenovo ThinkPad tanpa HDD,no_expansion,5,agg_4939,Lenovo,ThinkPad Lenovo ThinkPad T14s,Ultrabook,14 inch 1920x1080,Intel Core i5,8GB,256GB SSD,Intel Iris Xe Graphics,1.28kg,5759840,0.42
+Lenovo ThinkPad tanpa HDD,stemming_only,1,agg_4986,Lenovo,thinkpad Lenovo thinkpad,Notebook,15.6 inch 1920x1080,Intel Core i5 10210U,16GB,1TB SSD,Intel UHD Graphics,1.95kg,7984000,0.4748
+Lenovo ThinkPad tanpa HDD,stemming_only,2,agg_5750,Lenovo,Thinkpad ThinkPad T470s,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,1.3kg,3294240,0.4501
+Lenovo ThinkPad tanpa HDD,stemming_only,3,agg_7256,Lenovo,ThinkPad 15 Intel,Ultrabook,,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,9688100,0.4372
+Lenovo ThinkPad tanpa HDD,stemming_only,4,agg_4154,Lenovo,ThinkPad E15 ThinkPad E16,Notebook,15.6 inch 1920x1080,AMD Ryzen 5,16GB,,AMD Radeon Graphics,1.7kg,11039840,0.4323
+Lenovo ThinkPad tanpa HDD,stemming_only,5,agg_4939,Lenovo,ThinkPad Lenovo ThinkPad T14s,Ultrabook,14 inch 1920x1080,Intel Core i5,8GB,256GB SSD,Intel Iris Xe Graphics,1.28kg,5759840,0.42
+Lenovo ThinkPad tanpa HDD,with_expansion,1,agg_7256,Lenovo,ThinkPad 15 Intel,Ultrabook,,Intel Core i5,8GB,512GB SSD,Intel Integrated Graphics,,9688100,0.5403
+Lenovo ThinkPad tanpa HDD,with_expansion,2,agg_4986,Lenovo,thinkpad Lenovo thinkpad,Notebook,15.6 inch 1920x1080,Intel Core i5 10210U,16GB,1TB SSD,Intel UHD Graphics,1.95kg,7984000,0.5345
+Lenovo ThinkPad tanpa HDD,with_expansion,3,agg_5750,Lenovo,Thinkpad ThinkPad T470s,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,1.3kg,3294240,0.5002
+Lenovo ThinkPad tanpa HDD,with_expansion,4,agg_4939,Lenovo,ThinkPad Lenovo ThinkPad T14s,Ultrabook,14 inch 1920x1080,Intel Core i5,8GB,256GB SSD,Intel Iris Xe Graphics,1.28kg,5759840,0.488
+Lenovo ThinkPad tanpa HDD,with_expansion,5,agg_5381,Lenovo,ThinkPad T480s Lenovo Thinkpad,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,500GB SSD,Intel UHD Graphics 620,1.32kg,5608800,0.4656
+ngoding budget 8 juta,with_expansion,1,agg_6997,Acer,Extensa,Ultrabook,,AMD Ryzen 5,8GB,512GB SSD,AMD Radeon Graphics,,6458100,0.2162
+ngoding budget 8 juta,with_expansion,2,agg_6648,HP,"15.6"" Full HD",Notebook,15.6 inch,Intel Core i5,8GB,256GB SSD,Intel Integrated Graphics,,5599840,0.2022
+ngoding budget 8 juta,with_expansion,3,agg_7213,Lenovo,V15,Ultrabook,,AMD Ryzen 5,8GB,512GB SSD,AMD Radeon Graphics,,6648100,0.2018
+ngoding budget 8 juta,with_expansion,4,agg_7027,Lenovo,Ryzen 5 Quad Core - (8 GB/512 GB SSD/Windows 11 Home) V15 Laptop,Notebook,,AMD Ryzen 5,8GB,512GB SSD,AMD Radeon Graphics,,7218100,0.2012
+ngoding budget 8 juta,with_expansion,5,agg_4690,Gateway,"14.1"" Ultra Slim Notebook",Notebook,14.1 inch 1920x1080,Intel Core i5,16GB,1TB SSD,Intel Iris Xe Graphics,1.81kg,6864000,0.1999
+laptop maksimal 8000000,no_expansion,1,agg_4829,Asus,Chromebook CX9 CX9400CEA,Ultrabook,14 inch 1920x1080,apple ci7,16GB,512GB SSD,Intel Iris Xe Graphics,1.15kg,3264000,0.9673
+laptop maksimal 8000000,no_expansion,2,agg_5750,Lenovo,Thinkpad ThinkPad T470s,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,1.3kg,3294240,0.9668
+laptop maksimal 8000000,no_expansion,3,agg_4293,Dell,Latitude 7400,Ultrabook,14 inch 1920x1080,Intel Core i7 8665U,16GB,256GB SSD,i7-8665U,1.36kg,3327840,0.9664
+laptop maksimal 8000000,no_expansion,4,agg_5550,Dell,Xps7390-7954Slv-Pus,Ultrabook,13.4 inch 1920x1200,Intel Core i7,32GB,512GB SSD,Intel® Iris Plus Graphics,1.32kg,3328000,0.9663
+laptop maksimal 8000000,no_expansion,5,agg_4890,Dell,Latitude 7300,Ultrabook,13.3 inch 1920x1080,Intel Core i7 8665,16GB,16GB SSD,i7-8665,1.25kg,3454080,0.9642
+laptop maksimal 8000000,stemming_only,1,agg_4829,Asus,Chromebook CX9 CX9400CEA,Ultrabook,14 inch 1920x1080,apple ci7,16GB,512GB SSD,Intel Iris Xe Graphics,1.15kg,3264000,0.9673
+laptop maksimal 8000000,stemming_only,2,agg_5750,Lenovo,Thinkpad ThinkPad T470s,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,1.3kg,3294240,0.9668
+laptop maksimal 8000000,stemming_only,3,agg_4293,Dell,Latitude 7400,Ultrabook,14 inch 1920x1080,Intel Core i7 8665U,16GB,256GB SSD,i7-8665U,1.36kg,3327840,0.9664
+laptop maksimal 8000000,stemming_only,4,agg_5550,Dell,Xps7390-7954Slv-Pus,Ultrabook,13.4 inch 1920x1200,Intel Core i7,32GB,512GB SSD,Intel® Iris Plus Graphics,1.32kg,3328000,0.9663
+laptop maksimal 8000000,stemming_only,5,agg_4890,Dell,Latitude 7300,Ultrabook,13.3 inch 1920x1080,Intel Core i7 8665,16GB,16GB SSD,i7-8665,1.25kg,3454080,0.9642
+laptop maksimal 8000000,with_expansion,1,agg_4829,Asus,Chromebook CX9 CX9400CEA,Ultrabook,14 inch 1920x1080,apple ci7,16GB,512GB SSD,Intel Iris Xe Graphics,1.15kg,3264000,0.9673
+laptop maksimal 8000000,with_expansion,2,agg_5750,Lenovo,Thinkpad ThinkPad T470s,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,1.3kg,3294240,0.9668
+laptop maksimal 8000000,with_expansion,3,agg_4293,Dell,Latitude 7400,Ultrabook,14 inch 1920x1080,Intel Core i7 8665U,16GB,256GB SSD,i7-8665U,1.36kg,3327840,0.9664
+laptop maksimal 8000000,with_expansion,4,agg_5550,Dell,Xps7390-7954Slv-Pus,Ultrabook,13.4 inch 1920x1200,Intel Core i7,32GB,512GB SSD,Intel® Iris Plus Graphics,1.32kg,3328000,0.9663
+laptop maksimal 8000000,with_expansion,5,agg_4890,Dell,Latitude 7300,Ultrabook,13.3 inch 1920x1080,Intel Core i7 8665,16GB,16GB SSD,i7-8665,1.25kg,3454080,0.9642
+kisaran 10 juta ram 8gb,no_expansion,1,agg_5308,Dell,Latitude 5420,Notebook,14 inch 1920x1080,Intel Core i7,16GB,256GB SSD,Intel Iris Xe Graphics,,8000000,1.0
+kisaran 10 juta ram 8gb,no_expansion,2,agg_5446,Dell,Xps 13 7390 Xps7390-7121Slv-Pus,Ultrabook,13.3 inch 3840x2160,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics,1.27kg,8000000,1.0
+kisaran 10 juta ram 8gb,no_expansion,3,agg_5905,Dell,Inspiron 3511,Notebook,15.6 inch 1920x1080,Intel Core i7,32GB,1TB SSD,Intel Iris Xe Graphics,1.68kg,8016000,0.9992
+kisaran 10 juta ram 8gb,no_expansion,4,agg_5058,Dell,Xps 9710,Gaming,17 inch 3840x2400,Intel Core i7 11800H,64GB,4TB SSD,NVIDIA GeForce RTX 3050,2.51kg,8063840,0.9988
+kisaran 10 juta ram 8gb,no_expansion,5,agg_4993,Dell,Xps7390-7681Slv-Pus,Ultrabook,13.3 inch 3840x2160,Intel Core i7,16GB,1TB SSD,Intel Integrated Graphics,1.2kg,8234880,0.9914
+kisaran 10 juta ram 8gb,stemming_only,1,agg_5308,Dell,Latitude 5420,Notebook,14 inch 1920x1080,Intel Core i7,16GB,256GB SSD,Intel Iris Xe Graphics,,8000000,1.0
+kisaran 10 juta ram 8gb,stemming_only,2,agg_5446,Dell,Xps 13 7390 Xps7390-7121Slv-Pus,Ultrabook,13.3 inch 3840x2160,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics,1.27kg,8000000,1.0
+kisaran 10 juta ram 8gb,stemming_only,3,agg_5905,Dell,Inspiron 3511,Notebook,15.6 inch 1920x1080,Intel Core i7,32GB,1TB SSD,Intel Iris Xe Graphics,1.68kg,8016000,0.9992
+kisaran 10 juta ram 8gb,stemming_only,4,agg_5058,Dell,Xps 9710,Gaming,17 inch 3840x2400,Intel Core i7 11800H,64GB,4TB SSD,NVIDIA GeForce RTX 3050,2.51kg,8063840,0.9988
+kisaran 10 juta ram 8gb,stemming_only,5,agg_4993,Dell,Xps7390-7681Slv-Pus,Ultrabook,13.3 inch 3840x2160,Intel Core i7,16GB,1TB SSD,Intel Integrated Graphics,1.2kg,8234880,0.9914
+kisaran 10 juta ram 8gb,with_expansion,1,agg_5308,Dell,Latitude 5420,Notebook,14 inch 1920x1080,Intel Core i7,16GB,256GB SSD,Intel Iris Xe Graphics,,8000000,1.0
+kisaran 10 juta ram 8gb,with_expansion,2,agg_5446,Dell,Xps 13 7390 Xps7390-7121Slv-Pus,Ultrabook,13.3 inch 3840x2160,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics,1.27kg,8000000,1.0
+kisaran 10 juta ram 8gb,with_expansion,3,agg_5905,Dell,Inspiron 3511,Notebook,15.6 inch 1920x1080,Intel Core i7,32GB,1TB SSD,Intel Iris Xe Graphics,1.68kg,8016000,0.9992
+kisaran 10 juta ram 8gb,with_expansion,4,agg_5058,Dell,Xps 9710,Gaming,17 inch 3840x2400,Intel Core i7 11800H,64GB,4TB SSD,NVIDIA GeForce RTX 3050,2.51kg,8063840,0.9988
+kisaran 10 juta ram 8gb,with_expansion,5,agg_4993,Dell,Xps7390-7681Slv-Pus,Ultrabook,13.3 inch 3840x2160,Intel Core i7,16GB,1TB SSD,Intel Integrated Graphics,1.2kg,8234880,0.9914
+"berat maksimal 1,5 kg ssd 256gb",no_expansion,1,agg_4829,Asus,Chromebook CX9 CX9400CEA,Ultrabook,14 inch 1920x1080,apple ci7,16GB,512GB SSD,Intel Iris Xe Graphics,1.15kg,3264000,0.993
+"berat maksimal 1,5 kg ssd 256gb",no_expansion,2,agg_5750,Lenovo,Thinkpad ThinkPad T470s,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,1.3kg,3294240,0.9927
+"berat maksimal 1,5 kg ssd 256gb",no_expansion,3,agg_4293,Dell,Latitude 7400,Ultrabook,14 inch 1920x1080,Intel Core i7 8665U,16GB,256GB SSD,i7-8665U,1.36kg,3327840,0.9924
+"berat maksimal 1,5 kg ssd 256gb",no_expansion,4,agg_5550,Dell,Xps7390-7954Slv-Pus,Ultrabook,13.4 inch 1920x1200,Intel Core i7,32GB,512GB SSD,Intel® Iris Plus Graphics,1.32kg,3328000,0.9922
+"berat maksimal 1,5 kg ssd 256gb",no_expansion,5,agg_4786,Dell,Latitude 7200 2-in-1,Ultrabook,12.3 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,0.86kg,3518400,0.9908
+"berat maksimal 1,5 kg ssd 256gb",stemming_only,1,agg_4829,Asus,Chromebook CX9 CX9400CEA,Ultrabook,14 inch 1920x1080,apple ci7,16GB,512GB SSD,Intel Iris Xe Graphics,1.15kg,3264000,0.993
+"berat maksimal 1,5 kg ssd 256gb",stemming_only,2,agg_5750,Lenovo,Thinkpad ThinkPad T470s,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,1.3kg,3294240,0.9927
+"berat maksimal 1,5 kg ssd 256gb",stemming_only,3,agg_4293,Dell,Latitude 7400,Ultrabook,14 inch 1920x1080,Intel Core i7 8665U,16GB,256GB SSD,i7-8665U,1.36kg,3327840,0.9924
+"berat maksimal 1,5 kg ssd 256gb",stemming_only,4,agg_5550,Dell,Xps7390-7954Slv-Pus,Ultrabook,13.4 inch 1920x1200,Intel Core i7,32GB,512GB SSD,Intel® Iris Plus Graphics,1.32kg,3328000,0.9922
+"berat maksimal 1,5 kg ssd 256gb",stemming_only,5,agg_4786,Dell,Latitude 7200 2-in-1,Ultrabook,12.3 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,0.86kg,3518400,0.9908
+"berat maksimal 1,5 kg ssd 256gb",with_expansion,1,agg_4829,Asus,Chromebook CX9 CX9400CEA,Ultrabook,14 inch 1920x1080,apple ci7,16GB,512GB SSD,Intel Iris Xe Graphics,1.15kg,3264000,0.993
+"berat maksimal 1,5 kg ssd 256gb",with_expansion,2,agg_5750,Lenovo,Thinkpad ThinkPad T470s,Ultrabook,14 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,1.3kg,3294240,0.9927
+"berat maksimal 1,5 kg ssd 256gb",with_expansion,3,agg_4293,Dell,Latitude 7400,Ultrabook,14 inch 1920x1080,Intel Core i7 8665U,16GB,256GB SSD,i7-8665U,1.36kg,3327840,0.9924
+"berat maksimal 1,5 kg ssd 256gb",with_expansion,4,agg_5550,Dell,Xps7390-7954Slv-Pus,Ultrabook,13.4 inch 1920x1200,Intel Core i7,32GB,512GB SSD,Intel® Iris Plus Graphics,1.32kg,3328000,0.9922
+"berat maksimal 1,5 kg ssd 256gb",with_expansion,5,agg_4786,Dell,Latitude 7200 2-in-1,Ultrabook,12.3 inch 1920x1080,Intel Core i7,16GB,512GB SSD,Intel UHD Graphics 620,0.86kg,3518400,0.9908

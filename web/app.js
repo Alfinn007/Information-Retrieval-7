@@ -560,7 +560,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <div class="spec-item">
               <span class="spec-k">OS/BERAT:</span>
-              <span class="spec-v">${escapeHtml(item.os)} · ${escapeHtml(item.weight)}</span>
+              <span class="spec-v">${[item.os, item.weight].filter(Boolean).map(escapeHtml).join(' · ') || '-'}</span>
             </div>
           </div>
 

@@ -216,3 +216,27 @@ def test_paket2_explicit_specs_and_touchscreen():
 
     c_as, _ = parse_constraints("laptop buat android studio")
     assert c_as.required_os is None and c_as.ram_min == 8
+
+
+def test_protected_indonesian_stemming_and_stem_aware_expansion():
+    from src.preprocessor import TextPreprocessor
+
+    pre = TextPreprocessor(use_stemming=True)
+    # Kata berimbuhan Bahasa Indonesia ter-stem ke bentuk dasar
+    assert pre.stem_token("perkuliahan") == "kuliah"
+    assert pre.stem_token("mendesain") == "desain"
+    assert pre.stem_token("mengedit") == "edit"
+    assert pre.stem_token("pekerjaan") == "kerja"
+    assert pre.stem_token("pembelajaran") == "ajar"
+    assert pre.stem_token("menggambar") == "gambar"
+    # Token teknis, merek, desimal, dan kode alfanumerik tetap terlindungi
+    for protected in ("thinkpad", "predator", "inspiron", "gaming", "ultrabook", "1.2kg", "16gb", "i5", "rtx"):
+        assert pre.stem_token(protected) == protected, f"Token teknis tidak boleh rusak: {protected}"
+
+    expander = QueryExpander(DICT_JSON_PATH, preprocessor=pre)
+    terms, matched = expander.expand_with_matches("laptop untuk perkuliahan dan pemrograman")
+    assert matched, "Kueri berimbuhan harus cocok melalui stem-aware expansion"
+    assert any(tok in terms.split() for tok in ("i5", "i7", "ssd", "notebook"))
+
+    c_des, _ = parse_constraints("laptop buat mendesain dan mengedit video")
+    assert c_des.require_creator_spec is True and c_des.ram_min == 8

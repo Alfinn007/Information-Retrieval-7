@@ -14,8 +14,6 @@ CONTEXTUAL_CHEAP_SPECS = {
     "coding": "i5 ryzen5 i3 8gb 16gb ssd fhd notebook ultrabook",
     "kuliah": "notebook i3 ryzen3 celeron pentium 8gb 4gb ssd murah terjangkau entry",
     "kantor": "notebook ultrabook i3 i5 ryzen3 ryzen5 8gb ssd fhd murah terjangkau",
-    "macbook": "apple macbook air macos ssd",
-    "apple": "apple macbook air macos ssd",
 }
 
 PRODUCT_IDENTITY_TOKENS = {
@@ -188,10 +186,7 @@ class QueryExpander:
             'i3', 'i5', 'i7', 'i9', 'celeron', 'pentium', 'atom', 'xeon',
             'ryzen3', 'ryzen5', 'ryzen7', 'ryzen9', 'ultra', 'm1', 'm2', 'm3', 'm4',
         }
-        
         weak_tokens = {'celeron', 'pentium', 'atom', '2gb', '4gb'}
-        apple_blocked_tokens = {'celeron', 'pentium', 'atom', 'i3', 'ryzen3', '2gb', '4gb', 'hdd', 'notebook'}
-        has_apple_identity = bool(re.search(r'\b(?:macbook|apple|macos|mac\s+os|imac)\b', query_lower))
         generic_product_noise = {'ssd', 'retina'}
 
         seen_values, tokens = set(), []
@@ -220,10 +215,6 @@ class QueryExpander:
                 if user_has_ram and tok in ram_tokens:
                     continue
                 if user_has_storage and tok in storage_tokens:
-                    continue
-                if has_apple_identity and tok in apple_blocked_tokens:
-                    continue
-                if (user_has_heavy_task or user_ram_val >= 8) and tok in weak_tokens:
                     continue
                 if (user_has_heavy_task or user_ram_val >= 8) and tok in weak_tokens:
                     continue

@@ -9,7 +9,7 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from src.config import DICT_JSON_PATH, LEGACY_CSV_PATH
+from src.config import CATALOG_CSV_PATH, DICT_JSON_PATH
 from src.engine import LaptopRecommenderEngine, parse_storage_specs, parse_weight_kg
 from src.expander import QueryExpander
 from src.preprocessor import TextPreprocessor
@@ -18,8 +18,9 @@ from src.repository import LaptopRepository
 
 @pytest.fixture(scope="module")
 def catalog_engine():
-    repo = LaptopRepository().load_legacy_csv(LEGACY_CSV_PATH)
-    eng = LaptopRecommenderEngine(repo, TextPreprocessor(), QueryExpander(DICT_JSON_PATH))
+    repo = LaptopRepository().load_catalog(CATALOG_CSV_PATH)
+    pre = TextPreprocessor(use_stemming=True)
+    eng = LaptopRecommenderEngine(repo, pre, QueryExpander(DICT_JSON_PATH, preprocessor=pre))
     eng.fit_index()
     return eng
 
@@ -29,6 +30,7 @@ def _build_ground_truth_oracle(df: pd.DataFrame):
     brand = df["brand"].astype(str).str.strip().str.lower()
     name = df["name"].astype(str).str.strip().str.lower()
     cpu = df["cpu"].astype(str).str.strip().str.lower()
+    gpu = df["gpu"].astype(str).str.strip().str.lower()
     os_col = df["os"].astype(str).str.strip().str.lower()
     disp = df["display"].astype(str).str.strip().str.lower()
     cat = df["category"].astype(str).str.strip().str.lower()
@@ -44,6 +46,10 @@ def _build_ground_truth_oracle(df: pd.DataFrame):
     has_touch = disp.str.contains("touchscreen", regex=False).to_numpy()
     is_conv = cat.str.contains(r"2 in 1|convertible", regex=True).to_numpy()
     is_gaming = (cat == "gaming").to_numpy()
+    is_rtx4060 = gpu.str.contains(r"(?<![a-z0-9])rtx\s*4060(?![a-z0-9])", regex=True).to_numpy()
+    is_gaming_capable = (
+        is_gaming | gpu.str.contains(r"gtx|rtx|rx\s*[567]\d{2,3}m?|radeon\s+r9|960m|965m|970m|980m", regex=True).to_numpy()
+    )
     impossible = price < 0
 
     return [
@@ -87,8 +93,8 @@ def _build_ground_truth_oracle(df: pd.DataFrame):
         ("ThinkPad RAM 16 GB", name.str.contains(r"\bthinkpad\b", regex=True).to_numpy() & (ram >= 16)),
         ("laptop macbook", name.str.contains(r"\bmacbook\b", regex=True).to_numpy()),
         ("MacBook Air", (name.str.contains(r"\bmacbook\b", regex=True) & name.str.contains(r"\bair\b", regex=True)).to_numpy()),
-        ("Lenovo ThinkPad T480", impossible),
-        ("MacBook M3", impossible),
+        ("Lenovo ThinkPad T480", (lenovo & name.str.contains(r"\bthinkpad\b", regex=True).to_numpy() & name.str.contains(r"\bt480\b", regex=True).to_numpy())),
+        ("MacBook M3", (name.str.contains(r"\bmacbook\b", regex=True).to_numpy() & cpu.str.contains(r"\bapple\s+m3\b", regex=True).to_numpy())),
         # RAM / drive (14)
         ("RAM 16 GB", ram >= 16),
         ("minimal RAM 16 GB", ram >= 16),
@@ -114,12 +120,13 @@ def _build_ground_truth_oracle(df: pd.DataFrame):
         ("wajib touchscreen", has_touch),
         ("tanpa touchscreen", ~has_touch),
         ("laptop 2 in 1 touch screen", is_conv & has_touch),
-        # CPU / GPU / OS (7)
-        ("RTX 4060", impossible),
-        ("NVIDIA RTX 4060", impossible),
-        ("laptop gaming RTX 4060 budget 20 juta", impossible),
-        ("Windows 11", impossible),
-        ("laptop dengan Windows 11", impossible),
+        # CPU / GPU / OS (8, termasuk 1 kueri mustahil modern)
+        ("RTX 4060", is_rtx4060),
+        ("NVIDIA RTX 4060", is_rtx4060),
+        ("laptop gaming RTX 4060 budget 20 juta", is_rtx4060 & is_gaming_capable & (ram >= 8) & (price <= 20_000_000)),
+        ("gaming RTX 4060 maksimal 5 juta", impossible),
+        ("Windows 11", (os_col == "windows 11").to_numpy()),
+        ("laptop dengan Windows 11", (os_col == "windows 11").to_numpy()),
         ("Intel Core i5", cpu.str.contains(r"\bintel\s+core\s+i5\b", regex=True).to_numpy()),
         ("Linux", (os_col == "linux").to_numpy()),
         # Kategori (1)
@@ -127,12 +134,12 @@ def _build_ground_truth_oracle(df: pd.DataFrame):
     ]
 
 
-_ORACLE_DF = LaptopRepository().load_legacy_csv(LEGACY_CSV_PATH).df
+_ORACLE_DF = LaptopRepository().load_catalog(CATALOG_CSV_PATH).df
 _AUDIT_CASES = _build_ground_truth_oracle(_ORACLE_DF)
 
 
 @pytest.mark.parametrize("query,mask", _AUDIT_CASES, ids=[q for q, _ in _AUDIT_CASES])
-def test_audit_71_queries_exact_config_ids(catalog_engine, query, mask):
+def test_audit_72_queries_exact_config_ids(catalog_engine, query, mask):
     df = catalog_engine.repo.df
     expected_rows = df.loc[mask]
     expected_ids = set(expected_rows["id"].astype(str).tolist())
@@ -143,7 +150,7 @@ def test_audit_71_queries_exact_config_ids(catalog_engine, query, mask):
         )
     )
 
-    out = catalog_engine.search(query, top_n=1000)
+    out = catalog_engine.search(query, top_n=10000)
     got_ids = set()
     for _, row in out.results.iterrows():
         got_ids.add(str(row["id"]))
@@ -183,13 +190,13 @@ def test_semantic_query_pairs_return_identical_config_ids(catalog_engine):
     ]
 
     for group in groups:
-        baseline_out = catalog_engine.search(group[0], top_n=1000)
+        baseline_out = catalog_engine.search(group[0], top_n=10000)
         baseline_ids = sorted(
             [str(r["id"]) for _, r in baseline_out.results.iterrows()]
             + [str(v["id"]) for _, r in baseline_out.results.iterrows() for v in (r.get("variants") or [])]
         )
         for q in group[1:]:
-            other_out = catalog_engine.search(q, top_n=1000)
+            other_out = catalog_engine.search(q, top_n=10000)
             other_ids = sorted(
                 [str(r["id"]) for _, r in other_out.results.iterrows()]
                 + [str(v["id"]) for _, r in other_out.results.iterrows() for v in (r.get("variants") or [])]
